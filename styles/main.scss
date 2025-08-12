@@ -1,0 +1,28 @@
+@import "tailwindcss";
+@import "./variables";
+@import "./fonts";
+
+* {
+    box-sizing: border-box;
+}
+
+#root {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    animation: fiexdDisply 1.8s ease-in forwards;
+}
+
+@keyframes fiexdDisply {
+    from {
+        overflow: hidden;
+    }
+
+    to {
+        overflow: auto;
+    }
+}
