@@ -1,120 +1,134 @@
 .container {
-  padding: 4rem 2rem;
+  padding: 6rem  2rem;
   background: #f9f9f9;
-
-  .heading {
-    font-size: 2rem;
-    margin-bottom: 0.5rem;
-  }
-
-  .subheading {
-    font-size: 1.25rem;
-    color: #555;
-    margin-bottom: 2rem;
-  }
+  background-image: url(../../../public/images/backdrop.webp);
+  background-position: bottom right;
+  background-size: cover;
+  margin-bottom: 20%;
 
   .cards {
     display: grid;
-    gap: 1.5rem;
-    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
-    margin-top: 2rem;
+    gap: 2rem;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    margin-top: 3rem;
+    margin-bottom: -20%;
   }
 
   .card {
-    background: $light;
-    padding: 1.5rem;
-    border-radius: 0.5rem;
-    transition: all 1s ease, box-shadow 0.3s ease;
-    box-shadow: 0px 20px 70px 0px rgba(38, 42, 76, 0.15);
     position: relative;
+    background: #fff;
+    border-radius: 0.75rem;
+    padding: 2rem;
     overflow: hidden;
+    border: 1px solid #eee;
+    transition: all 0.3s ease;
+    cursor: pointer;
+    box-shadow: 0 8px 20px rgba(3, 27, 63, 0.08);
 
-    img {
-      position: absolute;
-      width: 100%;
-      height: 100%;
-      top: 0;
-      left: 0;
-      z-index: -1;
-      opacity: 0;
-      transition: opacity 0.8s ease-in-out;
-    }
-
-    &__icon {
-      div {
-        padding: 16px;
-        background-color: $primary;
-        display: inline-block;
-        border-radius: 100%;
-        margin-bottom: 2.2rem;
-
-        svg {
-          color: $light;
-        }
-      }
+    span {
+      font-size: 0.85rem;
+      color: #666;
+      display: block;
+      margin-bottom: 1rem;
+      position: relative;
+      z-index: 2;
     }
 
     h3 {
-      padding-bottom: 1.5rem;
       font-size: 1.25rem;
-      border-bottom: 1px solid $primary;
+      margin-bottom: 0.75rem;
+      line-height: 1.4;
+      position: relative;
+      z-index: 2;
+      border-bottom: 2px solid #031B3F;
+      padding-bottom: 0.5rem;
+      transition: border-color 0.3s ease;
+      color: #031B3F;
     }
 
     p {
-      color: #666;
-      font-size: 1rem;
-      margin: 1.5rem 0;
+      opacity: 0;
+      max-height: 0;
+      overflow: hidden;
+      color: #555;
+      margin-bottom: 1.5rem;
+      line-height: 1.6;
+      position: relative;
+      z-index: 2;
+      transition: all 0.4s ease;
     }
 
-    &:hover {
-      transform: translateY(-5px);
-      box-shadow: 0 8px 12px rgba(0, 0, 0, 0.15);
+    .readMore {
+      font-weight: 500;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      color: #031B3F;
+      text-decoration: none;
+      position: relative;
+      z-index: 2;
+      transition: all 0.3s ease;
+
+      svg {
+        transition: transform 0.3s ease;
+      }
+
+      &:hover {
+        color: #ff9900;
+
+        svg {
+          transform: translateX(4px);
+        }
+      }
     }
 
-    &:hover {
-      transform: translateY(-5px);
-      box-shadow: 0 8px 12px rgba(0, 0, 0, 0.15);
+    .card__bg {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      border-radius: 0.75rem;
+      overflow: hidden;
+      z-index: 0;
 
       img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        opacity: 0;
+        transform: scale(1);
+        transition: all 0.4s ease;
+        filter: brightness(0.4);
+      }
+    }
+
+    &:hover,
+    &.active {
+      transform: translateY(-6px);
+      box-shadow: 0 15px 40px rgba(3, 27, 63, 0.25);
+
+      .card__bg img {
         opacity: 1;
+        transform: scale(1.1);
+      }
+
+      span,
+      h3,
+      p,
+      .readMore {
+        color: #fff;
       }
 
       h3 {
-        border-color: $secondary;
+        border-color: #fff;
       }
 
-      .card__icon div {
-        background-color: $secondary;
+      p {
+        opacity: 1;
+        max-height: 200px;
       }
     }
   }
-}
-.readMore {
-    display: inline-flex;
-    align-items: center;
-    gap: 8px;
-    background: linear-gradient(90deg, $primary, $secondary);
-    color: #fff;
-    padding: 0.6rem 1.2rem;
-    border-radius: 50px;
-    border: none;
-    font-size: 0.9rem;
-    font-weight: 500;
-    cursor: pointer;
-    transition: all 0.3s ease;
-    margin-top: 1rem;
 
-    svg {
-        transition: transform 0.3s ease;
-    }
-
-    &:hover {
-        background: linear-gradient(90deg, $primary, $secondary);
-        transform: translateY(-2px);
-        box-shadow: 0 4px 15px rgba(0,0,0,0.15);
-
-        svg {
-            transform: translateX(4px);
-        }
-    }
 }

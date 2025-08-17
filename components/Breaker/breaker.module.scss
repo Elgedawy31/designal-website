@@ -1,0 +1,45 @@
+.ruller {
+    position: relative;
+    width: 100%;
+    height: 100px;
+    transform: rotate(180deg);
+    background: #f9f9f9;
+    animation: moveRuller 100s linear infinite;
+    background: url("/images/ruller.webp") repeat-x;
+    background-size: auto 100%;
+}
+
+.city {
+    position: relative;
+    width: 100%;
+    height: 200px;
+
+    background: url("/images/city.webp") repeat-x;
+    background-size: auto 100%;
+
+    animation: moveCity 60s linear infinite;
+}
+
+.container {
+    // background: #f9f9f9;
+}
+
+@keyframes moveCity {
+    from {
+        background-position-x: 0;
+    }
+
+    to {
+        background-position-x: 100%;
+    }
+}
+
+@keyframes moveRuller {
+    from {
+        background-position-x: 0;
+    }
+
+    to {
+        background-position-x: 100%;
+    }
+}

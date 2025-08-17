@@ -8,6 +8,7 @@
 
 html {
     scroll-behavior: smooth;
+    font-family: nexa;
 }
 
 #root {
@@ -38,7 +39,7 @@ body {
 }
 
 .my-tab-active {
-    @apply bg-white shadow-md border-b-4 border-[#031B3F] text-[#031B3F];
+    @apply bg-white shadow-md border-b-4 border-[#1f54a2] text-[#031B3F];
 }
 
 .my-tab-inactive {

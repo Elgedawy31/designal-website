@@ -1,7 +1,7 @@
 import styles from "./sections.module.scss"
-function SectionsHead({subtitle,title,description,position}) {
+function SectionsHead({subtitle,title,description,position,dark = false}) {
   return (
-    <div className={position ? position :""}>
+    <div className={`${position ? position : ""} ${dark ? styles.dark : ""}`}>
       <p className={styles.subtitle}>{subtitle}</p>
       <h2 className={styles.title}>{title}</h2>
       <p className={styles.description}>

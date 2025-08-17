@@ -1,4 +1,4 @@
-import logo from "@/public/images/logo.webp"
+import logo from "@/public/images/PumpedLogo.webp"
 
 export let nav = {
     logo,

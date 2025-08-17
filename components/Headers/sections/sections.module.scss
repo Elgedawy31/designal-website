@@ -1,22 +1,31 @@
-  .subtitle {
-    color: $primary;
-    font-weight: 700;
-    font-size: 1rem;
-    letter-spacing: 1.5px;
-    margin-bottom: 10px;
-  }
+.subtitle {
+  color: $secondary;
+  font-weight: 700;
+  font-size: 1rem;
+  letter-spacing: 1.5px;
+  margin-bottom: 10px;
+}
 
-  .title {
-    font-weight: 700;
-    font-size: 2.125em;
-    line-height: 1.2;
-    margin-bottom: 37px;
-    color: $primary;
-  }
+.title {
+  font-weight: 700;
+  font-size: 2.125em;
+  line-height: 1.2;
+  margin-bottom: 37px;
+  color: $primary;
+}
 
+.description {
+  margin-bottom: 25px;
+  color: $secondary;
+  line-height: 1.6;
+  font-size: 1rem;
+}
+
+/* لو فيه كلاس dark */
+.dark {
+  .subtitle,
+  .title,
   .description {
-    margin-bottom: 25px;
-    color: $secondary;
-    line-height: 1.6;
-    font-size: 1rem;
+    color: #fff; // أبيض بدل الألوان العادية
   }
+}

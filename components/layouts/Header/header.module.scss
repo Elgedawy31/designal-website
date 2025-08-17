@@ -1,10 +1,7 @@
 .header {
-    position: fixed;
-    top: 0;
-    left: 0;
+
     width: 100%;
-    animation: moveDown 1s ease-in forwards;
-    z-index: 100;
+
 
     @keyframes moveDown {
         from {
@@ -19,10 +16,6 @@
     &__container {
         display: flex;
         justify-content: space-between;
-        background-color: #ffffff9a;
-        // border-bottom: 1px solid $light;
-        // border-left: 1px solid $light;
-        // border-right: 1px solid $light;
         padding: 20px 15px 15px 15px;
 
         border-bottom-left-radius: 25px;
@@ -36,12 +29,14 @@
             a {
                 font-weight: 600;
                 font-size: .8rem;
-                color: $primary;
+                color: $light;
                 transition: $trans;
-                padding: 5px 15px;
+                padding: 5px 0;
+                margin: 0 15px;
+                border-bottom: 2px solid transparent;
 
                 &:hover {
-                    color: $light;
+                    border-color: $light;
                 }
 
                 &:target {
@@ -71,5 +66,28 @@
         // }
 
 
+    }
+
+    &__client {
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        animation: moveDown 1s ease-in forwards;
+        z-index: 100;
+        background-color: transparent;
+
+    }
+}
+
+.scrolled {
+    background-color: #fff;
+
+    a {
+        color: $primary;
+
+        &:hover {
+            border-color: $primary !important;
+        }
     }
 }

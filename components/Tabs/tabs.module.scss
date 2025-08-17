@@ -1,3 +1,93 @@
-.tab{
-    
+/* tabs.module.scss */
+.tab {
+  width: 100%;
+  font-family: 'Inter', sans-serif;
+
+  .tab-list {
+    display: flex;
+    // gap: 12px;
+    overflow-x: auto;
+    padding-bottom: 4px;
+    margin-bottom: 16px;
+    scrollbar-width: thin;
+    scrollbar-color: $primary $light;
+
+    &::-webkit-scrollbar {
+      height: 6px;
+    }
+
+    &::-webkit-scrollbar-thumb {
+      background: $primary;
+      border-radius: 3px;
+    }
+
+    &::-webkit-scrollbar-track {
+      background: $light;
+      border-radius: 3px;
+    }
+  }
+
+  .my-tab {
+    padding: 10px 20px;
+    // border-radius: 30px;
+    font-weight: 600;
+    font-size: 0.95rem;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    border-bottom: 2px solid transparent;
+    white-space: nowrap;
+
+    &-active {
+      color: $secondary;
+      border-color: $primary;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+    }
+
+    &-inactive {
+      background-color: $light;
+      color: #333;
+      border-color: #ddd;
+
+      &:hover {
+        background-color: #747789;
+        color: $light;
+        // border-color: $primary;
+
+      }
+    }
+  }
+
+  .panelContent {
+    display: flex;
+    gap: 20px;
+    align-items: flex-start;
+
+    .panelImage {
+      border-radius: 10px;
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+      flex: 0 0 40%;
+    }
+
+    .checkList {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+      flex: 1;
+
+      li {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        font-size: 1rem;
+        margin-bottom: 12px;
+        color: #031B3F;
+
+        .checkIcon {
+          color: $secondary;
+          width: 20px;
+          height: 20px;
+        }
+      }
+    }
+  }
 }

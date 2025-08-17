@@ -1,6 +1,7 @@
 import "@/styles/main.scss"
 import localFont from 'next/font/local'
 import Header from "@/components/layouts/Header/Header";
+import Footer from "@/components/layouts/Footer/Footer";
 
 
 // ----------- Font ------------
@@ -28,6 +29,7 @@ export default function RootLayout({ children }) {
       >
         <Header />
         {children}
+        <Footer />
       </body>
     </html>
   );

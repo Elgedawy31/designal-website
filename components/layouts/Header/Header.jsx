@@ -3,15 +3,18 @@ import Container from "../Container/Container"
 import { nav } from "@/data/layout"
 import Link from "next/link"
 import styles from "./header.module.scss"
+import HeaderContainer from "./Container"
 
 function Header() {
+
     return (
-        <header className={styles.header}>
+        <HeaderContainer>        
+            <header className={styles.header} >
             <Container>
                 <div className={styles.header__container}>
                     {/* ------------logo----------- */}
                     <Link href={"/"} className={styles.header__container__logo}>
-                        <Image  src={nav.logo.src} width={100} height={32} alt="Designal Logo" aria-label="Designal Logo" />
+                        <Image src={nav.logo.src} width={70} height={32} alt="Designal Logo" aria-label="Designal Logo" />
                         <div className={styles.header__container__logo__back}></div>
                     </Link>
 
@@ -26,6 +29,8 @@ function Header() {
                 </div>
             </Container>
         </header >
+        </HeaderContainer>
+
     )
 }
 

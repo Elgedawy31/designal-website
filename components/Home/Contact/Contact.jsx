@@ -1,57 +1,88 @@
+import SectionsHead from "@/components/Headers/sections/Sections";
 import styles from "./contact.module.scss";
 
 export default function Contact() {
   return (
     <section className={styles.contact}>
       <div className={styles.container}>
+
+        {/* Form Section */}
+        <div className={styles.formCard}>
+          <h2>Let's start talking with us</h2>
+          <form>
+            <div className={styles.row}>
+              <div className={styles.field}>
+                <label>Name</label>
+                <input type="text" placeholder="Name" required />
+              </div>
+              <div className={styles.field}>
+                <label>Company</label>
+                <input type="text" placeholder="Company" required />
+              </div>
+            </div>
+
+            <div className={styles.row}>
+              <div className={styles.field}>
+                <label>Phone</label>
+                <input type="text" placeholder="Phone" required />
+              </div>
+              <div className={styles.field}>
+                <label>Email</label>
+                <input type="email" placeholder="Email" required />
+              </div>
+            </div>
+
+            <div className={styles.field}>
+              <label>Departments</label>
+              <select>
+                <option>Technology</option>
+                <option>Support</option>
+                <option>Sales</option>
+              </select>
+            </div>
+
+            <div className={styles.field}>
+              <label>Message</label>
+              <textarea placeholder="Message" rows={4} required></textarea>
+            </div>
+
+            <button type="submit">Book Now!</button>
+          </form>
+        </div>
+
+        {/* Info Section */}
         <div className={styles.infoSection}>
-          <h2>Let’s Talk</h2>
-          <p>
-            We’d love to hear from you! Fill in the form or reach us directly through the details below.
-          </p>
+          <SectionsHead
+            subtitle="ABOUT DESIGNAL"
+            title="Where Expertise Meets Every Engine"
+            description="Et purus duis sollicitudin dignissim habitant. Egestas nulla quis venenatis cras sed eu massa eu faucibus. Urna fusce"
+          />
 
-          <div className={styles.contactCards}>
-            <div className={styles.card}>
-              <span className={styles.icon}>
-                📞
-              </span>
-              <div>
-                <h4>Call Us</h4>
-                <p>+20 123 456 789</p>
-              </div>
+          <div className={styles.feature}>
+            <span className={styles.icon}><svg xmlns="http://www.w3.org/2000/svg" width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="lucide lucide-circle-check-icon lucide-circle-check"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg></span>
+            <div>
+              <h4>Professional Expert</h4>
+              <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
             </div>
+          </div>
 
-            <div className={styles.card}>
-              <span className={styles.icon}>
-                📧
-              </span>
-              <div>
-                <h4>Email Us</h4>
-                <p>hello@example.com</p>
-              </div>
+          <div className={styles.feature}>
+            <span className={styles.icon}><svg xmlns="http://www.w3.org/2000/svg" width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="lucide lucide-circle-check-icon lucide-circle-check"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg></span>
+            <div>
+              <h4>Technology & Innovations</h4>
+              <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
             </div>
+          </div>
 
-            <div className={styles.card}>
-              <span className={styles.icon}>
-                📍
-              </span>
-              <div>
-                <h4>Visit Us</h4>
-                <p>123 Main Street, Cairo</p>
-              </div>
+          <div className={styles.feature}>
+            <span className={styles.icon}><svg xmlns="http://www.w3.org/2000/svg" width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="lucide lucide-circle-check-icon lucide-circle-check"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg></span>
+            <div>
+              <h4>Premium Support</h4>
+              <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
             </div>
           </div>
         </div>
 
-        <form className={styles.form}>
-          <div className={styles.row}>
-            <input type="text" placeholder="Your Name" required />
-            <input type="email" placeholder="Your Email" required />
-          </div>
-          <input type="text" placeholder="Subject" required />
-          <textarea placeholder="Your Message" rows="5" required></textarea>
-          <button type="submit">Send Message</button>
-        </form>
       </div>
     </section>
   );

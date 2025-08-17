@@ -1,12 +1,14 @@
 const nextConfig = {
-  // output: 'export',
+  output: 'export',
   sassOptions: {
     includePaths: ['./styles'],
-    additionalData: `$primary: #031B3F; $secondary: #5f7da9; $light:#FFF;$trans: .3s;`,
+    additionalData: `$primary: #031B3F; $secondary: #1f54a2; $light:#FFF;$blue_gray: #031b3fb3;$trans: .3s;`,
 
   },
+
   images: {
-    domains: ['placehold.co'],
+      domains: ['placehold.co'],
+    unoptimized: true,
   },
 };
 

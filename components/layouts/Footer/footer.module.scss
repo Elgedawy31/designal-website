@@ -1,0 +1,108 @@
+.footer {
+  background: #07111e;
+  color: #c7c7c7;
+  padding: 4rem 2rem 2rem;
+
+  .container {
+    max-width: 1200px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 2.5rem;
+  }
+
+  .col {
+    h2.logo {
+      font-size: 1.8rem;
+      font-weight: 700;
+      color: #fff;
+      margin-bottom: 1rem;
+    }
+
+    h3 {
+      color: #fff;
+      font-size: 1.2rem;
+      margin-bottom: 1rem;
+      position: relative;
+
+      &::after {
+        content: "";
+        display: block;
+        width: 40px;
+        height: 2px;
+        background: #1ea5ff;
+        margin-top: 0.3rem;
+      }
+    }
+
+    p {
+      font-size: 0.95rem;
+      line-height: 1.6;
+      margin-bottom: 1rem;
+    }
+
+    .readMore {
+      color: #1ea5ff;
+      font-weight: 600;
+      font-size: 0.95rem;
+      text-decoration: none;
+      margin-bottom: 1.5rem;
+      display: inline-block;
+    }
+
+    .socials {
+      display: flex;
+      gap: 0.8rem;
+      margin-top: 1rem;
+
+      svg {
+        width: 28px;
+        height: 28px;
+        padding: 6px;
+        border-radius: 50%;
+        background: rgba(255, 255, 255, 0.08);
+        color: #fff;
+        cursor: pointer;
+        transition: all 0.3s ease;
+
+        &:hover {
+          background: #1ea5ff;
+        }
+      }
+    }
+
+    ul {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+
+      li {
+        margin-bottom: 0.7rem;
+        font-size: 0.95rem;
+        display: flex;
+        align-items: flex-start;
+        gap: 0.6rem;
+
+        svg {
+          color: #1ea5ff;
+          margin-top: 4px;
+        }
+      }
+    }
+  }
+
+  .copy {
+    margin-top: 3rem;
+    padding-top: 1.5rem;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+    text-align: center;
+    font-size: 0.85rem;
+    color: #aaa;
+
+    span {
+      display: block;
+      margin-top: 0.5rem;
+      color: #1ea5ff;
+    }
+  }
+}
