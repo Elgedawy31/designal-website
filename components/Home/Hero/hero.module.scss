@@ -1,27 +1,12 @@
 .section {
   height: 100vh;
   width: 100%;
-  background-color: gray;
-  background-image: url(../../../public/images/construction.webp);
-  background-position: top center;
-  background-size: cover;
+  background-color: #efeded;
+  position: relative;
   overflow: hidden;
 
 
-  // @`
 
-  &__building {
-    position: absolute;
-    top: 0;
-    left: 0;
-    background-image: url(../../../public/images/buildings.webp);
-    transform-origin: center;
-    background-size: cover;
-    background-repeat: no-repeat;
-    background-position: center top;
-    animation: move 1.2s ease-in forwards;
-
-  }
 
   @keyframes move {
     from {
@@ -35,33 +20,186 @@
     }
   }
 
+  &__bannar {
+    display: flex;
+    height: 100vh;
+    width: 100vw;
+
+    &__spliter {
+      flex: 1;
+      position: relative;
+    }
+  }
+
   &__backdrop {
-    background-color: rgba(0, 0, 0, 0.348);
-    border: 4px solid #ffffff9a;
-    position: absolute;
-    width: 100%;
+    position: fixed;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100vw;
     height: 100vh;
     top: 0;
     left: 0;
+    z-index: 1;
+    background-attachment: fixed;
+    opacity: 1;
+    will-change: font-size, opacity;
+    font-size: 4rem;
+    color: $light;
+    font-weight: bold;
+    pointer-events: none;
+    transition: font-size 0.3s ease-out;
+    transform: scale(0.8, 1.5);
+    letter-spacing: 0px;
   }
 
-  &__side {
+  &__darkBannar {
     position: absolute;
-    bottom: 4px;
-    left: 4px;
-    // background-color: #ffffff9a;
-    border: 10px solid #ffffff9a;
-    border-top-right-radius: 20px;
+    width: 100%;
+    height: 100%;
+    top: 0;
+    left: 0;
+    background-color: rgba(1, 1, 20, 0.678);
+  }
 
-    // &::after {
-    //   content: "";             
-    //   position: absolute;
-    //   top: 0;
-    //   left: 0;
-    //   width: 30px;           
-    //   height: 30px;         
-    //   background-color: #ffffff9a;
-    //     border-bottom-right-radius: 50% 50%;
-    // }
+  &__dropContainer1 {
+    z-index: 3;
+    transform-origin: 100% 100%;
+
+    width: 100%;
+    height: 120%;
+    position: absolute;
+    bottom: 0;
+    right: 0;
+    transform: rotate(332deg);
+  }
+
+  &__drop1 {
+    border-top-right-radius: 35%;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    position: relative;
+
+    &__tel {
+      right: 0;
+      top: 60%;
+      position: absolute;
+      transform-origin: bottom right;
+      transform: rotate(90deg);
+      background-color: #fff;
+      padding: 15px 20px;
+      border-top-right-radius: 20px;
+      border-top-left-radius: 20px;
+      box-shadow: 5px 5px 5px #ccc;
+    }
+
+    &__gredient {
+      position: absolute;
+      width: 100%;
+      height: 100%;
+      left: 0;
+      top: 0;
+      background: #031B3F;
+      background: linear-gradient(180deg, rgba(3, 27, 63, 0.79) 0%, rgba(34, 80, 148, 0.82) 100%);
+      z-index: 2;
+    }
+
+    img {
+      transform: rotate(27deg);
+      width: 100%;
+      height: 100%;
+      scale: 1.5;
+      background: #031B3F;
+      background: linear-gradient(180deg, rgba(3, 27, 63, 0.79) 0%, rgba(34, 80, 148, 0.82) 100%);
+    }
+  }
+
+  &__dropContainer2 {
+    z-index: 2;
+    width: 100%;
+    height: 100%;
+    top: 0;
+    transform: rotate(30deg);
+    transform-origin: top right;
+    right: 10%;
+  }
+
+  &__drop2 {
+    z-index: 2;
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    right: 15%;
+    overflow: hidden;
+
+    &__gredient {
+      position: absolute;
+      width: 100%;
+      height: 100%;
+      left: 0;
+      top: 0;
+      background: #031B3F;
+      background: linear-gradient(180deg, rgba(34, 80, 148, 0.82) 100%, rgba(3, 27, 63, 0.79) 0%);
+      z-index: 2;
+    }
+
+    img {
+      transform: rotate(210deg);
+      width: 100%;
+      height: 100%;
+      scale: 1.5;
+      background: #031B3F;
+      background: linear-gradient(180deg, rgba(3, 27, 63, 0.79) 0%, rgba(34, 80, 148, 0.82) 100%);
+    }
+  }
+
+  &__drop3 {
+    background-color: #e5e4e4;
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    right: -5%;
+  }
+
+  &__tel {
+    transform-origin: top right;
+    background-color: #fff;
+    border-bottom-right-radius: 50vw;
+    border-top-right-radius: 50vw;
+    padding: 15px 20px;
+    position: absolute;
+    top: 5%;
+    right: -15%;
+    box-shadow: 5px 5px 5px #ccc;
+    width: calc(100% + 10%);
+    transform: rotate(329.5deg);
+
+    div {
+      max-width: 40%;
+      margin-left: auto;
+    }
+  }
+
+  &__drop4 {
+    z-index: 2;
+    width: 100%;
+    height: 125%;
+    position: absolute;
+    left: -10%;
+    bottom: -25%;
+    overflow: hidden;
+    transform-origin: bottom right;
+    border-bottom-left-radius: 35%;
+
+    &__gredient {
+      position: absolute;
+      width: 100%;
+      height: 100%;
+      left: 0;
+      top: 0;
+      background-color: #e5e4e4;
+      z-index: 2;
+    }
   }
 }

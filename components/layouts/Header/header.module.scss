@@ -1,6 +1,6 @@
 .header {
     position: fixed;
-    top: 4px;
+    top: 0;
     left: 0;
     width: 100%;
     animation: moveDown 1s ease-in forwards;
@@ -20,9 +20,9 @@
         display: flex;
         justify-content: space-between;
         background-color: #ffffff9a;
-        border-bottom: 1px solid $light;
-        border-left: 1px solid $light;
-        border-right: 1px solid $light;
+        // border-bottom: 1px solid $light;
+        // border-left: 1px solid $light;
+        // border-right: 1px solid $light;
         padding: 20px 15px 15px 15px;
 
         border-bottom-left-radius: 25px;

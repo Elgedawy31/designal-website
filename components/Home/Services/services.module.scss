@@ -1,0 +1,120 @@
+.container {
+  padding: 4rem 2rem;
+  background: #f9f9f9;
+
+  .heading {
+    font-size: 2rem;
+    margin-bottom: 0.5rem;
+  }
+
+  .subheading {
+    font-size: 1.25rem;
+    color: #555;
+    margin-bottom: 2rem;
+  }
+
+  .cards {
+    display: grid;
+    gap: 1.5rem;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    margin-top: 2rem;
+  }
+
+  .card {
+    background: $light;
+    padding: 1.5rem;
+    border-radius: 0.5rem;
+    transition: all 1s ease, box-shadow 0.3s ease;
+    box-shadow: 0px 20px 70px 0px rgba(38, 42, 76, 0.15);
+    position: relative;
+    overflow: hidden;
+
+    img {
+      position: absolute;
+      width: 100%;
+      height: 100%;
+      top: 0;
+      left: 0;
+      z-index: -1;
+      opacity: 0;
+      transition: opacity 0.8s ease-in-out;
+    }
+
+    &__icon {
+      div {
+        padding: 16px;
+        background-color: $primary;
+        display: inline-block;
+        border-radius: 100%;
+        margin-bottom: 2.2rem;
+
+        svg {
+          color: $light;
+        }
+      }
+    }
+
+    h3 {
+      padding-bottom: 1.5rem;
+      font-size: 1.25rem;
+      border-bottom: 1px solid $primary;
+    }
+
+    p {
+      color: #666;
+      font-size: 1rem;
+      margin: 1.5rem 0;
+    }
+
+    &:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 8px 12px rgba(0, 0, 0, 0.15);
+    }
+
+    &:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 8px 12px rgba(0, 0, 0, 0.15);
+
+      img {
+        opacity: 1;
+      }
+
+      h3 {
+        border-color: $secondary;
+      }
+
+      .card__icon div {
+        background-color: $secondary;
+      }
+    }
+  }
+}
+.readMore {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background: linear-gradient(90deg, $primary, $secondary);
+    color: #fff;
+    padding: 0.6rem 1.2rem;
+    border-radius: 50px;
+    border: none;
+    font-size: 0.9rem;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    margin-top: 1rem;
+
+    svg {
+        transition: transform 0.3s ease;
+    }
+
+    &:hover {
+        background: linear-gradient(90deg, $primary, $secondary);
+        transform: translateY(-2px);
+        box-shadow: 0 4px 15px rgba(0,0,0,0.15);
+
+        svg {
+            transform: translateX(4px);
+        }
+    }
+}

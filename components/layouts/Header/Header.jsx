@@ -11,7 +11,7 @@ function Header() {
                 <div className={styles.header__container}>
                     {/* ------------logo----------- */}
                     <Link href={"/"} className={styles.header__container__logo}>
-                        <Image src={nav.logo.src} width={100} height={32} alt="Designal Logo" aria-label="Designal Logo" />
+                        <Image  src={nav.logo.src} width={100} height={32} alt="Designal Logo" aria-label="Designal Logo" />
                         <div className={styles.header__container__logo__back}></div>
                     </Link>
 
