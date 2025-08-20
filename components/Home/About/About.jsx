@@ -7,7 +7,8 @@ import styles from "./about.module.scss";
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/dist/ScrollTrigger";
 import Image from "next/image";
-import helemet from "@/public/images/cap.webp"
+// import helemet from "@/public/images/cap.webp"
+// import building from "@/public/images/aboutbuilding.webp"
 
 gsap.registerPlugin(ScrollTrigger);
 
@@ -65,7 +66,6 @@ function About() {
     }
   ]
 
-
   return (
     <section className={styles.section} ref={sectionRef} id="about">
       <Container>
@@ -73,12 +73,7 @@ function About() {
           <div className="flex flex-wrap md:flex-nowrap items-stretch -mx-4 relative gap-x-14">
             {/* Image */}
             <div className="w-full md:w-5/12 px-4 mb-8 md:mb-0">
-              <div className={styles.imgWrapper1}>
-                <img
-                  src="https://placehold.jp/500x700.png"
-                  alt="About Designal"
-                />
-              </div>
+              <div className={styles.imgWrapper1}></div>
             </div>
 
             {/* Text Side */}

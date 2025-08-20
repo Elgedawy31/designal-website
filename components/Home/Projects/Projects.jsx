@@ -7,6 +7,7 @@ import "swiper/css/navigation";
 import styles from "./projects.module.scss";
 import Container from "@/components/layouts/Container/Container";
 import SectionsHead from "@/components/Headers/sections/Sections";
+import Image from "next/image";
 
 function Projects() {
     const projects = [
@@ -38,7 +39,7 @@ function Projects() {
     ];
 
     return (
-        <section className={styles.container}>
+        <section className={styles.container} id="projects">
             <Container>
                 <div className={styles.content}>
                     <SectionsHead
@@ -67,7 +68,7 @@ function Projects() {
                         {projects.map((proj, idx) => (
                             <SwiperSlide key={idx}>
                                 <div className={styles.card}>
-                                    <img src={proj.img} alt={proj.title} />
+                                    <Image fill src={proj.img} alt={proj.title} />
                                     <div className={styles.overlay}>
                                         <h3>{proj.title}</h3>
                                         <span>{proj.category}</span>

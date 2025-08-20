@@ -1,0 +1,50 @@
+.subHeader {
+  position: relative;
+  width: 100%;
+  height: 500px;
+  background-image: url(../../../public/images/subheadbannar.webp);
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  background-attachment: fixed;
+
+  &::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background-image: url("/images/topography.svg"); 
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+    opacity: 0.2;
+  }
+
+  .overlay {
+    position: relative;
+    z-index: 2;
+    color: $light;
+
+    h1 {
+      font-size: 5rem;
+      font-weight: 800;
+      margin: 0;
+      letter-spacing: 2px;
+    }
+
+    p {
+      font-size: 1.2rem;
+      font-weight: 400;
+      margin-top: 10px;
+      color: #ccc;
+    }
+  }
+}
+.backdrop{
+    background-color: #031b3fea;
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 1;
+}

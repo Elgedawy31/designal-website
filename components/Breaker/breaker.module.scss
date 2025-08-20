@@ -20,10 +20,6 @@
     animation: moveCity 60s linear infinite;
 }
 
-.container {
-    // background: #f9f9f9;
-}
-
 @keyframes moveCity {
     from {
         background-position-x: 0;

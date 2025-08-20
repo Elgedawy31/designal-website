@@ -4,10 +4,9 @@ import styles from "./breaker.module.scss"
 function City() {
     return (
         <div className={styles.container}>
-
-        <div className={styles.city}>
-            <Image fill src={city.src} alt='ruuler image' />
-        </div>
+            <div className={styles.city}>
+                <Image fill src={city.src} alt='ruuler image' />
+            </div>
         </div>
     )
 }

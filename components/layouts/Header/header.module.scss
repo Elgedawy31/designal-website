@@ -1,93 +1,112 @@
 .header {
+  width: 100%;
 
-    width: 100%;
-
-
-    @keyframes moveDown {
-        from {
-            transform: translateY(-100%);
-        }
-
-        to {
-            transform: translate(0);
-        }
+  @keyframes moveDown {
+    from {
+      transform: translateY(-100%);
     }
 
-    &__container {
-        display: flex;
-        justify-content: space-between;
-        padding: 20px 15px 15px 15px;
-
-        border-bottom-left-radius: 25px;
-        border-bottom-right-radius: 25px;
-
-        &__nav {
-            display: flex;
-            gap: 5px;
-            align-items: center;
-
-            a {
-                font-weight: 600;
-                font-size: .8rem;
-                color: $light;
-                transition: $trans;
-                padding: 5px 0;
-                margin: 0 15px;
-                border-bottom: 2px solid transparent;
-
-                &:hover {
-                    border-color: $light;
-                }
-
-                &:target {
-                    background-color: $primary;
-                    border-radius: 50vw;
-                }
-            }
-        }
-
-        &__logo {
-            img {
-                transition: all .8s;
-                animation: moveUp 1s ease-in forwards;
-            }
-        }
-
-        // @keyframes moveUp {
-        //     from {
-        //         min-width: 200px;
-        //         transform: translate(calc(50vw - 50%), calc(50vh - 50%));
-        //     }
-
-        //     to {
-        //         min-width: 100px;
-        //         transform: translate(0, 0);
-        //     }
-        // }
-
-
+    to {
+      transform: translate(0);
     }
+  }
 
-    &__client {
-        position: fixed;
-        top: 0;
-        left: 0;
-        width: 100%;
-        animation: moveDown 1s ease-in forwards;
-        z-index: 100;
-        background-color: transparent;
+  &__container {
+    display: flex;
+    justify-content: space-between;
+    padding: 15px;
+    border-bottom-left-radius: 25px;
+    border-bottom-right-radius: 25px;
 
-    }
-}
+    &__nav {
+      display: flex;
+      gap: 5px;
+      align-items: center;
 
-.scrolled {
-    background-color: #fff;
-
-    a {
-        color: $primary;
+      a {
+        font-weight: 600;
+        font-size: 0.8rem;
+        color: $light;
+        transition: $trans;
+        padding: 5px 0;
+        margin: 0 15px;
+        border-bottom: 2px solid transparent;
 
         &:hover {
-            border-color: $primary !important;
+          border-color: $light;
         }
+
+        &:target {
+          background-color: $primary;
+          border-radius: 50vw;
+        }
+
+        @media (max-width: 700px) {
+          display: none;
+        }
+      }
     }
+
+    &__logo {
+      position: relative;
+      width: 60px;
+      height: 42px;
+
+      img {
+        position: absolute;
+        top: 0;
+        left: 0;
+        transition: all 0.5s ease;
+      }
+    }
+  }
+
+  &__client {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    animation: moveDown 1s ease-in forwards;
+    z-index: 100;
+    background-color: transparent;
+  }
+}
+
+// Logo Light in Dark Mode
+.logoLight {
+  opacity: 1;
+  visibility: visible;
+}
+
+// Logo Dark in light Mode
+.logoDark {
+  opacity: 0;
+  visibility: hidden;
+}
+
+// Scroll Event with header 
+.scrolled {
+  background-color: #fff;
+
+  &__container {
+    padding: 10px;
+  }
+
+  a ,button {
+    color: $primary;
+
+    &:hover {
+      border-color: $primary !important;
+    }
+  }
+
+  .logoLight {
+    opacity: 0;
+    visibility: hidden;
+  }
+
+  .logoDark {
+    opacity: 1;
+    visibility: visible;
+  }
 }

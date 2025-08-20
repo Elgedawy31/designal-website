@@ -26,26 +26,6 @@
       height: 100%;
       position: relative;
 
-      .textLayer {
-        position: relative;
-        top: 30%;
-        z-index: 10;
-        max-width: 600px;
-        margin-right: auto;
-        text-align: left;
-
-        h1 {
-          font-size: 4rem;
-          font-weight: 700;
-          margin-bottom: 1rem;
-          line-height: 1.2;
-        }
-
-        p {
-          font-size: 1.2rem;
-          margin-bottom: 2rem;
-        }
-      }
 
       .imageLayer {
         position: absolute;
@@ -70,7 +50,7 @@
 
       @keyframes zoomInOut {
         0% {
-          transform: scale(1) ;
+          transform: scale(1);
         }
 
         100% {
@@ -171,11 +151,41 @@
     }
   }
 
-  &__wave{
+  &__content {
+    position: absolute;
+    width: 100%;
+    height: 100vh;
+    z-index: 2;
+
+
+    .textLayer {
+      position: relative;
+      top: 30%;
+      z-index: 10;
+      max-width: 600px;
+      margin-right: auto;
+      text-align: left;
+
+      h1 {
+        font-size: 4rem;
+        font-weight: 700;
+        margin-bottom: 1rem;
+        line-height: 1.2;
+      }
+
+      p {
+        font-size: 1.2rem;
+        margin-bottom: 2rem;
+      }
+    }
+  }
+
+  &__wave {
     position: absolute;
     width: 100%;
     bottom: -10%;
-    left: 0;z-index: 10;
+    left: 0;
+    z-index: 10;
     transform: rotate(2deg);
   }
 }

@@ -1,71 +1,91 @@
-import SectionsHead from "@/components/Headers/sections/Sections";
+"use client";
+import { useState } from "react";
 import styles from "./services.module.scss";
-import Container from "@/components/layouts/Container/Container";
+import SectionsHead from "@/components/Headers/sections/Sections";
+import { Gamepad, Hammer, PaintbrushVertical } from "lucide-react";
+
+const servicesData = [
+  {
+    icon: <PaintbrushVertical />,
+    title: "Design - Build",
+    description:
+    "We offer complete design-build services, managing both design and construction for seamless execution.",
+  },
+  {
+    icon: <Hammer />,
+    title: "Pre Construction",
+    description:
+    "Our team assists in the early planning stages, providing cost estimates, scheduling, and feasibility studies.",
+  },
+  {
+    icon: <Gamepad />,
+    title: "Virtual Construction",
+    description:
+    "Using cutting-edge BIM and virtual modeling, we anticipate issues before construction begins.",
+  },
+  {
+    icon: <PaintbrushVertical />,
+    title: "Contracting",
+    description:
+    "We manage projects with a strong focus on quality, time efficiency, and budget control.",
+  },
+  {
+    icon: <PaintbrushVertical />,
+    title: "Pre Fabrication",
+    description:
+      "Our prefabrication solutions reduce waste, improve efficiency, and speed up construction timelines.",
+  },
+];
 
 export default function Services() {
-  const cards = [
-    {
-      title: "What’s Next For Contech & Construction?",
-      desc: "As the world slowly starts to shift into Phase Two of the Covid-19 pandemic ...",
-      date: "August 16, 2020. 12:15 PM",
-      img: "https://placehold.co/1000x600",
-    },
-    {
-      title: "Building The Future Through Architecture",
-      desc: "Lorem ipsum dolor sit amet, consectetur adipiscing elit.",
-      date: "August 16, 2020. 12:15 PM",
-      img: "https://placehold.co/1000x600",
-    },
-    {
-      title: "Is There Still A Market For Value-Add Construction?",
-      desc: "Lorem ipsum dolor sit amet, consectetur adipiscing elit.",
-      date: "August 16, 2020. 12:15 PM",
-      img: "https://placehold.co/1000x600",
-    },
-  ];
+  const [activeIndex, setActiveIndex] = useState(0);
 
   return (
-    <section className={styles.container}>
-      <Container>
-        <SectionsHead
-          subtitle="OUR SERVICES"
-          title="Where Expertise Meets Every Engine"
-          description="Et purus duis sollicitudin dignissim habitant. Egestas nulla quis venenatis cras sed eu massa eu faucibus. Urna fusce"
-          position="text-center"
-        />
-        <div className={styles.cards}>
-          {cards.map((card, idx) => (
-            <div
-              key={idx}
-              className={`${styles.card} ${idx === 1 ? styles.active : ""}`} 
+    <section className={styles.servicesSection} id="services">
+      
+      <div className={styles.imageWrapper}>
+        {/* <img
+          src="https://placehold.co/1600x700"
+          alt="Construction background"
+        /> */}
+      </div>
+
+      {/* Left Menu Box */}
+      <div className={`${styles.contentBox} ${styles.darkBox}`}>
+        <h2>Capabilities Deliver <br /> Optimal Results</h2>
+        <ul className={styles.menuList}>
+          {servicesData.map((service, index) => (
+            <li
+              key={index}
+              className={activeIndex === index ? styles.active : ""}
+              onClick={() => setActiveIndex(index)}
             >
-              <div className={styles.card__bg}>
-                <img src={card.img} alt="backdrop" />
-              </div>
-              <span>{card.date}</span>
-              <h3>{card.title}</h3>
-              <p>{card.desc}</p>
-              <a href="#" className={styles.readMore}>
-                Read More
-                <svg
-                  xmlns="http://www.w3.org/2000/svg"
-                  width="16"
-                  height="16"
-                  viewBox="0 0 24 24"
-                  fill="none"
-                  stroke="currentColor"
-                  strokeWidth="2"
-                  strokeLinecap="round"
-                  strokeLinejoin="round"
-                >
-                  <path d="M5 12h14" />
-                  <path d="m12 5 7 7-7 7" />
-                </svg>
-              </a>
-            </div>
+               {service.icon}  <span>{service.title}</span>
+            </li>
           ))}
-        </div>
-      </Container>
+        </ul>
+        <p>
+          Our diverse <a href="#">portfolio</a> represents decades of construction
+          experience backed by a passion for quality, outstanding client
+          <strong>service</strong> industry technologies.
+        </p>
+      </div>
+
+      {/* Right Content Box */}
+      <div className={styles.contentBox}>
+        <h2><span>{servicesData[activeIndex].title}</span> {servicesData[activeIndex].icon}</h2>
+        <p>{servicesData[activeIndex].description}</p>
+        <ul className={styles.detailList}>
+          <li>General Contracting</li>
+          <li>Pre-Construction</li>
+          <li>Design–Build</li>
+          <li>24-Hour Maintenance</li>
+          <li>Non-Profit</li>
+          <li>Repairing Building</li>
+          <li>Renovation</li>
+        </ul>
+
+      </div>
     </section>
   );
 }

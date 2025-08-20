@@ -21,11 +21,10 @@
   font-size: 1rem;
 }
 
-/* لو فيه كلاس dark */
 .dark {
   .subtitle,
   .title,
   .description {
-    color: #fff; // أبيض بدل الألوان العادية
+    color: #fff; 
   }
 }
