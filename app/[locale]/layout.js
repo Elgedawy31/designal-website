@@ -2,12 +2,14 @@ import "@/styles/main.scss"
 import localFont from "next/font/local"
 import Header from "@/components/layouts/Header/Header"
 import Footer from "@/components/layouts/Footer/Footer"
+import { NextIntlClientProvider, hasLocale } from 'next-intl';
+
 
 // ----------- Font Type ------------  //
 const nexa = localFont({
   src: [
-    { path: "../public/fonts/nexa-bold/NexaLight.otf", weight: "300", style: "normal" },
-    { path: "../public/fonts/nexa-bold/NexaBold.otf", weight: "700", style: "normal" }
+    { path: "../../public/fonts/nexa-bold/NexaLight.otf", weight: "300", style: "normal" },
+    { path: "../../public/fonts/nexa-bold/NexaBold.otf", weight: "700", style: "normal" }
   ],
   variable: "--font-nexa",
   display: "swap",
@@ -26,7 +28,7 @@ export const metadata = {
     siteName: "Designal Engineering",
     images: [
       {
-        url: "https://yourdomain.com/images/logo.webp", 
+        url: "https://yourdomain.com/images/logo.webp",
         width: 1200,
         height: 630,
         alt: "Designal Engineering",
@@ -37,14 +39,18 @@ export const metadata = {
   },
 }
 
-export default function RootLayout({ children }) {
-  return (
-    <html lang="en">
+export default function RootLayout(props ) {
+  console.log(props.params)
+return (
+  <html >
+    <NextIntlClientProvider>
+
       <body className={nexa.variable}>
         <Header />
-          {children}
+        {props.children}
         <Footer />
       </body>
-    </html>
-  )
+    </NextIntlClientProvider>
+  </html>
+)
 }

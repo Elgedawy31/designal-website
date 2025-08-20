@@ -5,8 +5,10 @@ import Link from "next/link";
 import styles from "./header.module.scss";
 import HeaderContainer from "./Container";
 import LanguageSelector from "@/components/Language/LaguageSelector";
+import { useTranslations } from "next-intl";
 
 function Header() {
+  const t = useTranslations("Header")
   return (
     <HeaderContainer>
       <header className={styles.header} id="main-header">
@@ -35,7 +37,7 @@ function Header() {
             <nav className={styles.header__container__nav}>
               {nav.links.map((item, index) => (
                 <Link href={item.path} key={index}>
-                  {item.label.toUpperCase()}
+                  {t(item.label).toUpperCase()}
                 </Link>
               ))}
               <LanguageSelector />

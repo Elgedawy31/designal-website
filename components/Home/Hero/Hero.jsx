@@ -4,8 +4,11 @@ import { Play } from "lucide-react";
 import HeroSwiper from "./swiper/Swiper";
 import FadeIn from "@/components/Animation/FadeIn";
 import SlideInLeft from "@/components/Animation/SlideIn";
+import { useTranslations } from "next-intl";
 
 export default function Hero() {
+  const t = useTranslations("Hero");
+
   return (
     <section
       className={styles.section}
@@ -20,8 +23,7 @@ export default function Hero() {
                 Your Trusted <span className={styles.outline}>Construction</span> Partner
               </h1>
               <p>
-                We Developed Landmark Real Estate Projects That Deliver Lasting Value To
-                Investors And Communities.
+                {t("description")}
               </p>
             </SlideInLeft>
 
@@ -31,15 +33,15 @@ export default function Hero() {
                   className={styles.primaryBtn}
                   aria-label="Work with us"
                 >
-                  Work With Us
+                  {t("workBtn")}
                 </button>
 
-                <button
+                {/* <button
                   className={styles.playBtn}
                   aria-label="Play company introduction video"
                 >
                   <Play aria-hidden="true" />
-                </button>
+                </button> */}
               </div>
             </SlideInLeft>
           </div>

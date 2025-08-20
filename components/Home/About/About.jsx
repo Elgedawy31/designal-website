@@ -7,6 +7,7 @@ import styles from "./about.module.scss";
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/dist/ScrollTrigger";
 import Image from "next/image";
+import { useTranslations } from "next-intl";
 // import helemet from "@/public/images/cap.webp"
 // import building from "@/public/images/aboutbuilding.webp"
 
@@ -14,6 +15,7 @@ gsap.registerPlugin(ScrollTrigger);
 
 function About() {
   const sectionRef = useRef(null);
+  const t = useTranslations("About");
 
   useEffect(() => {
     const elements = sectionRef.current.querySelectorAll(
@@ -38,30 +40,24 @@ function About() {
 
   const items = [
     {
-      label: "TECHNOLOGY",
+      label: t("mission"),
       image: "/images/building1.webp",
       checklist: [
-        "Intentional development authority",
-        "Stylistic formula method",
-        "Royal ability to listen design"
+        t("mission_description")
       ]
     },
     {
-      label: "MATERIALS",
+      label: t("vision"),
       image: "/images/building2.webp",
       checklist: [
-        "High quality materials",
-        "Eco friendly approach",
-        "Durable constructions"
+        t("vision_description"),
       ]
     },
     {
-      label: "APPROVED",
+      label: t("team"),
       image: "/images/building3.webp",
       checklist: [
-        "Government approved",
-        "Certified engineers",
-        "Trusted worldwide"
+        t("team_description")
       ]
     }
   ]
@@ -81,10 +77,13 @@ function About() {
               <div className={`${styles.textSide} flex flex-col h-full`}>
                 <div className="mb-10">
                   <SectionsHead
-                    subtitle={"ABOUT DESIGNAL"}
-                    title={"Where Expertise Meets Every Engine"}
+                    subtitle={t("subTitle")}
+                    title={t("title")}
                     description={
-                      "Et purus duis sollicitudin dignissim habitant. Egestas nulla quis venenatis cras sed eu massa eu faucibus. Urna fusce"
+                      <>
+                        <p className="mb-2">--{t("description1")}</p>
+                        <p>--{t("description2")}</p>
+                      </>
                     }
                   />
                 </div>

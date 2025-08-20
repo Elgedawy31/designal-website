@@ -3,46 +3,116 @@ import { useState } from "react";
 import styles from "./services.module.scss";
 import SectionsHead from "@/components/Headers/sections/Sections";
 import { Gamepad, Hammer, PaintbrushVertical } from "lucide-react";
+import { useTranslations } from "next-intl";
 
-const servicesData = [
-  {
-    icon: <PaintbrushVertical />,
-    title: "Design - Build",
-    description:
-    "We offer complete design-build services, managing both design and construction for seamless execution.",
-  },
-  {
-    icon: <Hammer />,
-    title: "Pre Construction",
-    description:
-    "Our team assists in the early planning stages, providing cost estimates, scheduling, and feasibility studies.",
-  },
-  {
-    icon: <Gamepad />,
-    title: "Virtual Construction",
-    description:
-    "Using cutting-edge BIM and virtual modeling, we anticipate issues before construction begins.",
-  },
-  {
-    icon: <PaintbrushVertical />,
-    title: "Contracting",
-    description:
-    "We manage projects with a strong focus on quality, time efficiency, and budget control.",
-  },
-  {
-    icon: <PaintbrushVertical />,
-    title: "Pre Fabrication",
-    description:
-      "Our prefabrication solutions reduce waste, improve efficiency, and speed up construction timelines.",
-  },
-];
 
 export default function Services() {
   const [activeIndex, setActiveIndex] = useState(0);
+  const t = useTranslations("Services")
+  const servicesData = [
+    {
+      icon: <PaintbrushVertical />,
+      title: t("service1"),
+      description: t("description1"),
+      header: t("service1__title"),
+      content: t("content1"),
+      list: [
+        t("s1_1"),
+        t("s1_2"),
+        t("s1_3"),
+        t("s1_4"),
+        t("s1_5"),
+      ]
+    },
+    {
+      icon: <Hammer />,
+      title: t("service2"),
+      description: t("description2"),
+      header: t("service2__title"),
+      content: t("content2"),
+      list: [
+        t("s2_1"),
+        t("s2_2"),
+        t("s2_3"),
+        t("s2_4"),
+        t("s2_5"),
+      ]
+    },
+    {
+      icon: <Gamepad />,
+      title: t("service3"),
+      description: t("description3"),
+      header: t("service3__title"),
+      content: t("content3"),
+      list: [
+        t("s3_1"),
+        t("s3_2"),
+        t("s3_3"),
+        t("s3_4"),
+        t("s3_5"),
+      ]
+    },
+    {
+      icon: <PaintbrushVertical />,
+      title: t("service4"),
+      description: t("description4"),
+      header: t("service4__title"),
+      content: t("content4"),
+      list: [
+        t("s4_1"),
+        t("s4_2"),
+        t("s4_3"),
+        t("s4_4"),
+        t("s4_5"),
+      ]
+    },
+    {
+      icon: <PaintbrushVertical />,
+      title: t("service5"),
+      description: t("description5"),
+      header: t("service5__title"),
+      content: t("content5"),
+      list: [
+        t("s5_1"),
+        t("s5_2"),
+        t("s5_3"),
+        t("s5_4"),
+        t("s5_5"),
+      ]
+    },
+    {
+      icon: <PaintbrushVertical />,
+      title: t("service6"),
+      description: t("description6"),
+      header: t("service6__title"),
+      content: t("content6"),
+      list: [
+        t("s6_1"),
+        t("s6_2"),
+        t("s6_3"),
+        t("s6_4"),
+        t("s6_5"),
+        t("s6_6"),
+      ]
+    },
+    {
+      icon: <PaintbrushVertical />,
+      title: t("service7"),
+      description: t("description7"),
+      header: t("service7__title"),
+      content: t("content7"),
+      list: [
+        t("s7_1"),
+        t("s7_2"),
+        t("s7_3"),
+        t("s7_4"),
+      ]
+    },
+  ];
 
   return (
     <section className={styles.servicesSection} id="services">
-      
+
       <div className={styles.imageWrapper}>
         {/* <img
           src="https://placehold.co/1600x700"
@@ -52,7 +122,7 @@ export default function Services() {
 
       {/* Left Menu Box */}
       <div className={`${styles.contentBox} ${styles.darkBox}`}>
-        <h2>Capabilities Deliver <br /> Optimal Results</h2>
+        <h2>{t("title")}</h2>
         <ul className={styles.menuList}>
           {servicesData.map((service, index) => (
             <li
@@ -60,29 +130,23 @@ export default function Services() {
               className={activeIndex === index ? styles.active : ""}
               onClick={() => setActiveIndex(index)}
             >
-               {service.icon}  <span>{service.title}</span>
+              {service.icon}  <span>{service.title}</span>
             </li>
           ))}
         </ul>
         <p>
-          Our diverse <a href="#">portfolio</a> represents decades of construction
-          experience backed by a passion for quality, outstanding client
-          <strong>service</strong> industry technologies.
+          {servicesData[activeIndex].description}
         </p>
       </div>
 
       {/* Right Content Box */}
       <div className={styles.contentBox}>
         <h2><span>{servicesData[activeIndex].title}</span> {servicesData[activeIndex].icon}</h2>
-        <p>{servicesData[activeIndex].description}</p>
+        <p>{servicesData[activeIndex].header}</p>
         <ul className={styles.detailList}>
-          <li>General Contracting</li>
-          <li>Pre-Construction</li>
-          <li>Design–Build</li>
-          <li>24-Hour Maintenance</li>
-          <li>Non-Profit</li>
-          <li>Repairing Building</li>
-          <li>Renovation</li>
+          {servicesData[activeIndex].list.map((item,index) => (
+          <li key={index}>{ item }</li>
+          ))}
         </ul>
 
       </div>
