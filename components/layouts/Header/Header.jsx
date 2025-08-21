@@ -11,7 +11,7 @@ function Header() {
   const t = useTranslations("Header")
   return (
     <HeaderContainer>
-      <header className={styles.header} id="main-header">
+      <header className={styles.header} dir="ltr" id="main-header">
         <Container>
           <div className={styles.header__container}>
 

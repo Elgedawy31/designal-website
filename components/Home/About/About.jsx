@@ -81,8 +81,8 @@ function About() {
                     title={t("title")}
                     description={
                       <>
-                        <p className="mb-2">--{t("description1")}</p>
-                        <p>--{t("description2")}</p>
+                        <p className="mb-2">--  {t("description1")}</p>
+                        <p>--  {t("description2")}</p>
                       </>
                     }
                   />
@@ -94,7 +94,7 @@ function About() {
                 </div>
 
                 <div className={styles.servicesBtn}>
-                  <a href="#services">Explore Our Services</a>
+                  <a href="#services">{t("services")}</a>
                 </div>
               </div>
             </div>

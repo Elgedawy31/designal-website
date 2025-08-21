@@ -4,9 +4,9 @@ function SectionsHead({subtitle,title,description,position,dark = false}) {
     <div className={`${position ? position : ""} ${dark ? styles.dark : ""}`}>
       <p className={styles.subtitle}>{subtitle}</p>
       <h2 className={styles.title}>{title}</h2>
-      <p className={styles.description}>
+      <div className={styles.description}>
         {description}
-      </p>
+      </div>
     </div>
   )
 }

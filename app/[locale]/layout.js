@@ -39,18 +39,21 @@ export const metadata = {
   },
 }
 
-export default function RootLayout(props ) {
-  console.log(props.params)
-return (
-  <html >
-    <NextIntlClientProvider>
 
-      <body className={nexa.variable}>
-        <Header />
-        {props.children}
-        <Footer />
-      </body>
-    </NextIntlClientProvider>
-  </html>
-)
+export default async function RootLayout({ children, params }) {
+  const {locale} = await params;
+  console.log(locale, " **** ")
+
+  return (
+    <html dir={locale === "ar" ? "rtl" : "ltr"}>
+      <NextIntlClientProvider>
+
+        <body className={nexa.variable}>
+          <Header />
+          {children}
+          <Footer />
+        </body>
+      </NextIntlClientProvider>
+    </html>
+  )
 }

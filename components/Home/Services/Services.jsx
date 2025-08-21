@@ -2,7 +2,7 @@
 import { useState } from "react";
 import styles from "./services.module.scss";
 import SectionsHead from "@/components/Headers/sections/Sections";
-import { Gamepad, Hammer, PaintbrushVertical } from "lucide-react";
+import { BookAlert, Cable, DraftingCompass, Gamepad, Hammer, Handshake, PaintbrushVertical, Wrench } from "lucide-react";
 import { useTranslations } from "next-intl";
 
 
@@ -15,7 +15,7 @@ export default function Services() {
       title: t("service1"),
       description: t("description1"),
       header: t("service1__title"),
-      content: t("content1"),
+      // content: t("content1"),
       list: [
         t("s1_1"),
         t("s1_2"),
@@ -29,7 +29,7 @@ export default function Services() {
       title: t("service2"),
       description: t("description2"),
       header: t("service2__title"),
-      content: t("content2"),
+      // content: t("content2"),
       list: [
         t("s2_1"),
         t("s2_2"),
@@ -39,11 +39,11 @@ export default function Services() {
       ]
     },
     {
-      icon: <Gamepad />,
+      icon: <Cable />,
       title: t("service3"),
       description: t("description3"),
       header: t("service3__title"),
-      content: t("content3"),
+      // content: t("content3"),
       list: [
         t("s3_1"),
         t("s3_2"),
@@ -53,11 +53,11 @@ export default function Services() {
       ]
     },
     {
-      icon: <PaintbrushVertical />,
+      icon: <Wrench />,
       title: t("service4"),
       description: t("description4"),
       header: t("service4__title"),
-      content: t("content4"),
+      // content: t("content4"),
       list: [
         t("s4_1"),
         t("s4_2"),
@@ -67,11 +67,11 @@ export default function Services() {
       ]
     },
     {
-      icon: <PaintbrushVertical />,
+      icon: <DraftingCompass />,
       title: t("service5"),
       description: t("description5"),
       header: t("service5__title"),
-      content: t("content5"),
+      // content: t("content5"),
       list: [
         t("s5_1"),
         t("s5_2"),
@@ -81,11 +81,11 @@ export default function Services() {
       ]
     },
     {
-      icon: <PaintbrushVertical />,
+      icon: <Handshake />,
       title: t("service6"),
       description: t("description6"),
       header: t("service6__title"),
-      content: t("content6"),
+      // content: t("content6"),
       list: [
         t("s6_1"),
         t("s6_2"),
@@ -96,11 +96,11 @@ export default function Services() {
       ]
     },
     {
-      icon: <PaintbrushVertical />,
+      icon: <BookAlert />,
       title: t("service7"),
       description: t("description7"),
       header: t("service7__title"),
-      content: t("content7"),
+      // content: t("content7"),
       list: [
         t("s7_1"),
         t("s7_2"),

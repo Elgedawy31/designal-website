@@ -1,81 +1,115 @@
-
 .section {
-  padding: 60px 20px;
-  background: #f9f9f9;
+    padding: 60px 20px;
+    background-image: url("../../../public/images/statsdrop.webp");
 
-  h2 {
-    text-align: center;
-    font-size: 2rem;
-    margin-bottom: 30px;
-    font-weight: 700;
-    color: $primary;
-    position: relative;
+    .container {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        align-items: stretch;
+        max-width: 1200px;
+        margin: 0 auto;
+        gap: 30px;
+        padding: 60px 10%;
 
-    &::after {
-      content: "";
-      display: block;
-      width: 60px;
-      height: 4px;
-      background: $secondary;
-      margin: 12px auto 0;
-      border-radius: 2px;
-    }
-  }
-
-  .faqItem {
-    max-width: 800px;
-    margin: 0 auto 15px auto;
-    background: #fff;
-    border-radius: 12px;
-    box-shadow: 0 4px 10px rgba(0,0,0,0.05);
-    overflow: hidden;
-    transition: all 0.3s ease;
-
-    &.active {
-      border: 1px solid rgba($secondary, 0.3);
-
-      .answer {
-        max-height: 500px;
-        padding: 15px 20px;
-      }
-
-      .question {
-        background: rgba($secondary, 0.08);
-        color: $secondary;
-      }
+        @media (max-width: 992px) {
+            grid-template-columns: 1fr;
+        }
     }
 
-    .question {
-      cursor: pointer;
-      padding: 15px 20px;
-      font-size: 1.1rem;
-      font-weight: 600;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      background: #f1f1f1;
-      color: $primary;
-      transition: all 0.3s ease;
+    .imageSide {
+        position: relative;
+        border-radius: 12px;
+        overflow: hidden;
+        min-height: 400px;
 
-      &:hover {
-        background: rgba($secondary, 0.1);
-        color: $secondary;
-      }
+        img {
+            object-fit: cover;
+        }
 
-      svg {
-        color: $secondary;
-      }
+        // .badge {
+        //     position: absolute;
+        //     width: 100%;
+        //     height: 100%;
+        //     left: 0;
+        //     background: $blue_gray;
+        //     z-index: 3;
+        // }
+
+        @media (max-width: 992px) {
+            min-height: 250px;
+        }
     }
 
-    .answer {
-      max-height: 0;
-      overflow: hidden;
-      transition: all 0.3s ease;
-      font-size: 1rem;
-      line-height: 1.6;
-      color: #444;
-      border-top: 1px solid #eee;
-      background: #fff;
+    .contentSide {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+
+        h2 {
+            font-size: 2rem;
+            font-weight: 700;
+            color: $light;
+            margin-bottom: 25px;
+
+            @media (max-width: 992px) {
+                text-align: center;
+            }
+        }
     }
-  }
+
+    .faqList {
+        .faqItem {
+            background: #fff;
+            border-radius: 12px;
+            margin-bottom: 15px;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+            overflow: hidden;
+            transition: all 0.3s ease;
+
+            &.active {
+                .answer {
+                    max-height: 500px;
+                    padding: 15px 20px;
+                }
+
+                .question {
+                    background: rgba($secondary, 0.08);
+                    color: $secondary;
+                }
+            }
+
+            .question {
+                cursor: pointer;
+                padding: 15px 20px;
+                font-size: 1.1rem;
+                font-weight: 600;
+                display: flex;
+                justify-content: space-between;
+                align-items: center;
+                background: #f1f1f1;
+                color: $primary;
+                transition: all 0.3s ease;
+
+                &:hover {
+                    background: rgba($secondary, 0.1);
+                    color: $secondary;
+                }
+
+                svg {
+                    color: $secondary;
+                }
+            }
+
+            .answer {
+                max-height: 0;
+                overflow: hidden;
+                transition: all 0.3s ease;
+                font-size: 1rem;
+                line-height: 1.6;
+                color: #444;
+                border-top: 1px solid #eee;
+                background: #fff;
+            }
+        }
+    }
 }

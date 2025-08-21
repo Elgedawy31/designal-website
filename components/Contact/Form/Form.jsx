@@ -3,7 +3,7 @@ import styles from "./form.module.scss"
 
 function Form() {
   const t = useTranslations("Contacts")
-  const tf = useTranslations("Contacts.form") // form translations
+  const tf = useTranslations("Contacts.form") 
 
   return (
     <section className={styles.section}>

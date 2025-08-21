@@ -4,13 +4,15 @@ import { FaWhatsapp, FaInstagram, FaXTwitter, FaLinkedinIn, FaFacebookF, FaYoutu
 import { MapPin, Phone, Mail, Clock } from "lucide-react"
 import Image from "next/image";
 import lightlogo from "@/public/images/logolight.webp"
+import { useTranslations } from "next-intl";
 
 function Footer() {
+  // const t = useTranslations("Footer")
   function openScial(link) {
     window.open(link, '_blank');
   }
   return (
-    <footer className={styles.footer}>
+    <footer className={styles.footer} dir="ltr">
       <div className={styles.container}>
         {/* Column 1 */}
         <div className={styles.col}>

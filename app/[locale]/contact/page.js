@@ -10,8 +10,6 @@ export default function Contact() {
   return (
     <>
       <SubHeader title={t("title")} description={t("description")}/>
-      
-      
       <Cards />
       <Questions />
       <Form />

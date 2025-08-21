@@ -2,7 +2,7 @@
 
 import { usePathname } from "next/navigation";
 import Link from "next/link";
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import styles from "./language.module.scss";
 import "flag-icons/css/flag-icons.min.css";
 
@@ -26,7 +26,7 @@ export default function LanguageSelector({ currentLocale }) {
         return segments.join("/") || "/";
     };
 
-    const current = languages.find((l) => l.code === currentLocale) || languages[0];
+    const current = languages.find((l) => l.code === pathname.split("/")[1]) || languages[0];
 
     return (
         <div className={styles.dropdown}>

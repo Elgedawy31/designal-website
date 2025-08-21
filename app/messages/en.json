@@ -2,13 +2,12 @@
   "HomePage": {
     "title": "Hello world!"
   },
-"Hero": {
-  "title": "Your Trusted <span>Construction</span> Partner",
-  "description": "We Developed Landmark Real Estate Projects That Deliver Lasting Value To Investors And Communities.",
-  "workBtn": "Work With Us",
-  "playBtn": "Play company introduction video"
-},
-
+  "Hero": {
+    "title": "Your Trusted <span>Construction</span> Partner",
+    "description": "We Developed Landmark Real Estate Projects That Deliver Lasting Value To Investors And Communities.",
+    "workBtn": "Work With Us",
+    "playBtn": "Play company introduction video"
+  },
   "Header": {
     "Home": "Home",
     "About us": "About us",
@@ -25,7 +24,8 @@
     "vision": "Our Vision",
     "vision_description": "To become a trusted leader in smart and sustainable design solutions for reinforced concrete buildings throughout Saudi Arabia and the region.",
     "team": "Our Team",
-    "team_description": "Our team brings together seasoned architects, structural engineers, and MEP specialists who work in harmony to deliver cohesive, buildable, and innovative design solutions. Every member is committed to precision, quality, and understanding the unique requirements of each client to ensure project success from concept to execution. "
+    "team_description": "Our team brings together seasoned architects, structural engineers, and MEP specialists who work in harmony to deliver cohesive, buildable, and innovative design solutions. Every member is committed to precision, quality, and understanding the unique requirements of each client to ensure project success from concept to execution. ",
+    "services": "Explore Our Services"
   },
   "Services": {
     "title": "Services",
@@ -108,9 +108,22 @@
     "mail": "Write Us",
     "email": "info@consto.co.uk",
     "subtitle": "Contact Information",
-    "title": "CONTACT US TODAY -- AND LET’S BRING -- YOUR VISION TO LIFE"
+    "title": "CONTACT US TODAY -- AND LET’S BRING -- YOUR VISION TO LIFE",
+    "form": {
+      "heading": "Send us a message",
+      "name": "Name",
+      "phone": "Phone Number",
+      "email": "Email",
+      "serviceType": "Service Type",
+      "serviceResidential": "Residential",
+      "serviceCommercial": "Commercial",
+      "serviceOther": "Other",
+      "budget": "Budget",
+      "size": "Size (sq.ft)",
+      "message": "Message",
+      "submit": "Send Message"
+    }
   },
-  
   "FAQ": {
     "title": "Frequently Asked Questions",
     "q1": "Do you provide support during the execution phase?",
@@ -118,5 +131,4 @@
     "q2": "Are your designs compliant with the Saudi Building Code?",
     "a2": "Absolutely: all our works comply with the Saudi Building Code and international standards."
   }
-
 }
