@@ -7,7 +7,7 @@ function Note() {
   return (
     <section className={styles.noteSection}>
       <div className={styles.overlay}></div>
-      <div className={styles.content}>
+      <div className={styles.content}  data-aos="fade-top" data-aos-duration="1500">
         <h2>{t("title")}</h2>
         <Link href="/contact" className={styles.ctaButton}>
           {t("btn")} <span>↗</span>

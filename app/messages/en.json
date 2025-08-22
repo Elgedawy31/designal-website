@@ -3,8 +3,8 @@
     "title": "Hello world!"
   },
   "Hero": {
-    "title": "Your Trusted <span>Construction</span> Partner",
-    "description": "We Developed Landmark Real Estate Projects That Deliver Lasting Value To Investors And Communities.",
+    "title": "DESIGNAL ENGINEERING <span>Construction</span> Partner",
+    "description": "From Concept to Construction… With You Every Step",
     "workBtn": "Work With Us",
     "playBtn": "Play company introduction video"
   },
@@ -15,8 +15,8 @@
     "Contact": "Contact"
   },
   "About": {
-    "title": "At DESIGNAL ENGINEERING, we turn engineering challenges into practical, buildable solutions.",
-    "subTitle": "ABOUT US",
+    "title": "ًWe turn engineering challenges into practical, buildable solutions.",
+    "subTitle": "About DESIGNAL ENGINEERING",
     "description1": "We are a specialized engineering design office focused on delivering precise, code-compliant, and cost-efficient designs for reinforced concrete buildings across Saudi Arabia and beyond.",
     "description2": "Whether your project is residential, commercial, or industrial—we provide full architectural, structural, electrical, and mechanical designs that align with your vision, budget, and timeline.",
     "mission": "Our Mission",
@@ -36,6 +36,8 @@
     "service5": "Shop Drawings",
     "service6": "Engineering Supervision",
     "service7": "BIM Services",
+    "slogan": "From concept to reality, we engineer every detail, crafting solutions that stand the test of time",
+
     "description1": "Complete façade and interior design with full architectural drawings tailored to client needs and code compliance.",
     "description2": "Reinforced concrete and steel  design (foundations, slabs, beams, etc.) with structural calculations per SBC Codes or ACI&AISC360.",
     "description3": "Design of lighting, power, wiring, and panels with safety code compliance.",
@@ -93,8 +95,8 @@
     "award": "Clients"
   },
   "Note": {
-    "title": "EXCITED TO START YOUR NEXT CONSTRUCT",
-    "btn": "Get A Quote"
+    "title": "PLAN SMARTER WITH US",
+    "btn": "Get A Consultation"
   },
   "ContactPage": {
     "title": "CONTACT",
@@ -102,13 +104,14 @@
   },
   "Contacts": {
     "office": "Head Office",
-    "address": "228 Cardigan Road, Leeds Geneva Switzerland",
+    "address": "Samir Abd El-Raouf, Al Manteqah Al Thamenah, Nasr City, Cairo, Egypt 2nd Floor, Al-Mottaheda Tower, KFS, Egypt",
     "phone": "Phones",
-    "number": "+1 (850) 344 0 66",
+    "number": "+20 15 5865 1040",
     "mail": "Write Us",
-    "email": "info@consto.co.uk",
+    "email": "contactus@designal.cc",
     "subtitle": "Contact Information",
     "title": "CONTACT US TODAY -- AND LET’S BRING -- YOUR VISION TO LIFE",
+    "social": "Social",
     "form": {
       "heading": "Send us a message",
       "name": "Name",
@@ -118,8 +121,8 @@
       "serviceResidential": "Residential",
       "serviceCommercial": "Commercial",
       "serviceOther": "Other",
-      "budget": "Budget",
-      "size": "Size (sq.ft)",
+      "company": "Company",
+      "subject": "Subject",
       "message": "Message",
       "submit": "Send Message"
     }
@@ -130,5 +133,36 @@
     "a1": "Yes, we provide site supervision and technical follow-up to ensure proper implementation of our designs.",
     "q2": "Are your designs compliant with the Saudi Building Code?",
     "a2": "Absolutely: all our works comply with the Saudi Building Code and international standards."
+  },
+  "Footer": {
+    "description": "We give value to the excellence and top class engineers, but in terms of accurate service.",
+    "readMore": "Read More »",
+    "solutionsTitle": "Our Services",
+    "solutions": {
+      "power": "Power And Energy",
+      "oil": "Oil and Lubricant",
+      "material": "Material Engineering",
+      "mechanical": "Mechanical Engineering",
+      "chemical": "Chemical Research",
+      "alternate": "Alternate Energy"
+    },
+    "quickLinksTitle": "Quick Links",
+    "quickLinks": {
+      "about": "About Us",
+      "news": "News",
+      "testimonials": "Testimonials",
+      "quote": "Contact us",
+      "faq": "FAQ",
+      "terms": "Terms and Conditions",
+      "privacy": "Privacy Policy"
+    },
+    "contactTitle": "Get In Touch",
+    "contact": {
+      "address": "Samir Abd El-Raouf, Al Manteqah Al Thamenah, Nasr City, Cairo, Egypt 2nd Floor, Al-Mottaheda Tower, KFS, Egypt",
+      "phone": "+20 15 5865 1040",
+      "email": "contactus@designal.cc",
+      "hours": "Sat – Thu : 9am to 5am"
+    },
+    "copy": "All Rights Reserved. "
   }
 }

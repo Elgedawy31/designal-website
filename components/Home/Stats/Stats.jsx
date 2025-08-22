@@ -18,7 +18,7 @@ function Stats() {
         <div className={styles.overlay}></div>
         <div className={styles.container}>
           {/* Left Title */}
-          <div className={styles.left}>
+          <div className={styles.left}  data-aos="fade-left" data-aos-duration="1000">
             <h2>
               {t("title")}
             </h2>
@@ -28,7 +28,7 @@ function Stats() {
           {/* Right Stats */}
           <div className={styles.right}>
             {statsData.map((stat, i) => (
-              <div key={i} className={styles.statItem}>
+              <div key={i} className={styles.statItem} data-aos="fade-bottom" data-aos-duration={`${(i * 200) + 1000}`}>
                 <span className={styles.number}>{stat.number}</span>
                 <span className={styles.label}>{stat.label}</span>
               </div>

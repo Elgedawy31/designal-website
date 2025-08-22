@@ -34,6 +34,18 @@
     // }
   }
 
+  .imageWrapper {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    min-height: 350px;
+  }
+
+  .dynamicImage {
+    object-fit: cover;
+    border-radius: 12px;
+  }
+
   .text-side {
 
     .subtitle {
@@ -220,22 +232,23 @@
     }
   }
 
-&__helmet {
-  position: absolute;
-  bottom: 10%;
-  right: 10%;
-  transform: translate(-50%, -50%);
+  &__helmet {
+    position: absolute;
+    bottom: 10%;
+    right: 10%;
+    transform: translate(-50%, -50%);
 
-  animation: orbit 20s linear infinite;
-}
+    animation: orbit 20s linear infinite;
+  }
 
-@keyframes orbit {
-  from {
-    transform: rotate(0deg) translateX(120px) rotate(0deg);
+  @keyframes orbit {
+    from {
+      transform: rotate(0deg) translateX(120px) rotate(0deg);
+    }
+
+    to {
+      transform: rotate(360deg) translateX(120px) rotate(-360deg);
+    }
   }
-  to {
-    transform: rotate(360deg) translateX(120px) rotate(-360deg);
-  }
-}
 
 }

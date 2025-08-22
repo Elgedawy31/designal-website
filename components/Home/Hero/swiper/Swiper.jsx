@@ -4,7 +4,7 @@ import { Autoplay, EffectFade } from "swiper";
 import "swiper/css";
 import "swiper/css/effect-fade";
 import bannar1 from "@/public/images/bannar.webp";
-import bannar2 from "@/public/images/bannar.webp";
+import bannar2 from "@/public/images/bannar2.webp";
 import Image from "next/image";
 import styles from "../hero.module.scss"
 

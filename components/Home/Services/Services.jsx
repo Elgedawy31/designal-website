@@ -122,10 +122,16 @@ export default function Services() {
 
       {/* Left Menu Box */}
       <div className={`${styles.contentBox} ${styles.darkBox}`}>
-        <h2>{t("title")}</h2>
+        <h2  data-aos="fade-left" data-aos-duration="1000">{t("title")}</h2>
+        <p  data-aos="fade-left" data-aos-duration="1000">
+          {/* this comment for Dynamic description you can uncomment it and it will work */}
+          {/* {servicesData[activeIndex].description} */}
+          {t("slogan")}
+        </p>
         <ul className={styles.menuList}>
           {servicesData.map((service, index) => (
             <li
+              data-aos="fade-left" data-aos-duration={`${(index * 100) + 1000}`}
               key={index}
               className={activeIndex === index ? styles.active : ""}
               onClick={() => setActiveIndex(index)}
@@ -134,21 +140,18 @@ export default function Services() {
             </li>
           ))}
         </ul>
-        <p>
-          {servicesData[activeIndex].description}
-        </p>
+
       </div>
 
       {/* Right Content Box */}
       <div className={styles.contentBox}>
-        <h2><span>{servicesData[activeIndex].title}</span> {servicesData[activeIndex].icon}</h2>
-        <p>{servicesData[activeIndex].header}</p>
+        <h2 data-aos="fade-left" data-aos-duration="1000"><span>{servicesData[activeIndex].title}</span> {servicesData[activeIndex].icon}</h2>
+        <p data-aos="fade-left" data-aos-duration="1000">{servicesData[activeIndex].header}</p>
         <ul className={styles.detailList}>
-          {servicesData[activeIndex].list.map((item,index) => (
-          <li key={index}>{ item }</li>
+          {servicesData[activeIndex].list.map((item, index) => (
+            <li key={index} data-aos="fade-left" data-aos-duration={`${(index * 100) + 1000}`}>{item}</li>
           ))}
         </ul>
-
       </div>
     </section>
   );

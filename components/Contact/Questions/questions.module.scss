@@ -1,6 +1,9 @@
 .section {
     padding: 60px 20px;
     background-image: url("../../../public/images/statsdrop.webp");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
 
     .container {
         display: grid;

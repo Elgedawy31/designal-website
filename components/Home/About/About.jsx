@@ -1,5 +1,5 @@
 "use client";
-import { useEffect, useRef } from "react";
+import { useState, useRef, useCallback } from "react";
 import Container from "@/components/layouts/Container/Container";
 import Tabs from "@/components/Tabs/Tabs";
 import SectionsHead from "@/components/Headers/sections/Sections";
@@ -8,8 +8,11 @@ import gsap from "gsap";
 import { ScrollTrigger } from "gsap/dist/ScrollTrigger";
 import Image from "next/image";
 import { useTranslations } from "next-intl";
-// import helemet from "@/public/images/cap.webp"
-// import building from "@/public/images/aboutbuilding.webp"
+import mission from "@/public/images/mission.webp"
+import vission from "@/public/images/vission.webp"
+import team from "@/public/images/team.webp"
+import { CheckCircle } from "lucide-react";
+
 
 gsap.registerPlugin(ScrollTrigger);
 
@@ -17,59 +20,52 @@ function About() {
   const sectionRef = useRef(null);
   const t = useTranslations("About");
 
-  useEffect(() => {
-    const elements = sectionRef.current.querySelectorAll(
-      "img, .text-side, .tabs, .experience, .readMoreBtn"
-    );
-    gsap.fromTo(
-      elements,
-      { y: 60, opacity: 0 },
-      {
-        y: 0,
-        opacity: 1,
-        duration: 1,
-        stagger: 0.2,
-        ease: "power3.out",
-        scrollTrigger: {
-          trigger: sectionRef.current,
-          start: "top 80%",
-        },
-      }
-    );
-  }, []);
+  const [activeTab, setActiveTab] = useState(0);
+
 
   const items = [
     {
       label: t("mission"),
-      image: "/images/building1.webp",
-      checklist: [
-        t("mission_description")
-      ]
+      image: mission,
+      checklist: [t("mission_description")],
     },
     {
       label: t("vision"),
-      image: "/images/building2.webp",
-      checklist: [
-        t("vision_description"),
-      ]
+      image: vission,
+      checklist: [t("vision_description")],
     },
     {
       label: t("team"),
-      image: "/images/building3.webp",
-      checklist: [
-        t("team_description")
-      ]
-    }
-  ]
+      image: team,
+      checklist: [t("team_description")],
+    },
+  ];
+
+  const TabImage = useCallback(() => {
+    return (
+      <div className={styles.imageWrapper} data-aos="fade-top" data-aos-duration="2000">
+        <Image
+          src={items[activeTab].image}
+          alt={items[activeTab].label}
+          fill
+          className={styles.dynamicImage}
+          priority
+        />
+      </div>
+    )
+  }, [activeTab])
 
   return (
     <section className={styles.section} ref={sectionRef} id="about">
       <Container>
         <div className={styles.section__container}>
           <div className="flex flex-wrap md:flex-nowrap items-stretch -mx-4 relative gap-x-14">
-            {/* Image */}
-            <div className="w-full md:w-5/12 px-4 mb-8 md:mb-0">
-              <div className={styles.imgWrapper1}></div>
+
+            {/* Image side */}
+            <div className="w-full md:w-5/12 px-4 mb-8 md:mb-0 flex items-center justify-center">
+
+              <TabImage />
+
             </div>
 
             {/* Text Side */}
@@ -81,32 +77,42 @@ function About() {
                     title={t("title")}
                     description={
                       <>
-                        <p className="mb-2">--  {t("description1")}</p>
-                        <p>--  {t("description2")}</p>
+                        <p className="mb-2 flex gap-2">
+                          <CheckCircle size={20} className="shrink-0 mt-2" />
+                          {t("description1")}
+                        </p>
+                        <p className="mb-2 flex gap-2">
+                          <CheckCircle size={20} className="shrink-0 mt-2" />
+                          {t("description2")}
+                        </p>
                       </>
                     }
                   />
                 </div>
 
                 {/* Tabs */}
-                <div className={`${styles.tabsWrapper} flex-grow`}>
-                  <Tabs items={items} />
+                <div className={`${styles.tabsWrapper} flex-grow`} data-aos="fade-top" data-aos-duration="1000">
+                  <Tabs items={items} active={activeTab} setActive={setActiveTab} />
                 </div>
 
-                <div className={styles.servicesBtn}>
+                <div className={styles.servicesBtn} data-aos="fade-in" data-aos-duration="2000">
                   <a href="#services">{t("services")}</a>
                 </div>
               </div>
             </div>
           </div>
-
         </div>
 
         <div>
-          <Image className={styles.section__helmet} width={348} height={205} src="/images/cap.webp" alt="Helmet image" />
+          <Image
+            className={styles.section__helmet}
+            width={348}
+            height={205}
+            src="/images/cap.webp"
+            alt="Helmet image"
+          />
         </div>
       </Container>
-      {/* <div className={styles.section__backdrop}></div> */}
     </section>
   );
 }

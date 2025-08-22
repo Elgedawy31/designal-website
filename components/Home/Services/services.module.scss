@@ -62,7 +62,7 @@
     [dir="rtl"] svg {
       right: auto;
       left: 5%;
-      transform: rotate(27deg); 
+      transform: rotate(27deg);
     }
   }
 
@@ -100,30 +100,69 @@
   li {
     font-size: 1.1rem;
     font-weight: 600;
-    margin-bottom: 1rem;
+    margin-bottom: 1.5rem;
     display: flex;
-    gap: 5px;
+    gap: 10px;
     cursor: pointer;
     transition: color 0.3s ease;
 
-    &:hover {
-      color: rgb(189, 189, 209);
+    span {
+      position: relative;
+      transition: color 0.4s ease-in-out;
+
+      &::after {
+        content: "";
+        width: 0;
+        height: 3px;
+        background-color: $light;
+        position: absolute;
+        bottom: -8px;
+        left: 0;
+        transform-origin: left;
+        transition: width 0.4s ease-in-out;
+      }
+
+      &:hover {
+        color: rgb(189, 189, 209);
+
+        &::after {
+          width: 100%;
+        }
+      }
+    }
+
+    &.active {
+      color: $light;
+
+      span {
+        color: $light;
+
+        &::after {
+          width: 100%;
+        }
+      }
     }
   }
+
+
 }
 
 .active {
   color: $light;
-  text-decoration: underline;
-  text-decoration-color: $light;
-  text-underline-offset: 14px;
-  text-decoration-thickness: 3px;
+
+  span {
+
+    &::after {
+      width: 100%;
+    }
+  }
 }
 
 .detailList {
   list-style: disc;
-  margin: 1.5rem 0 0 1.5rem;
+  margin: 4rem 0 0 1.5rem;
   padding: 0;
+
 
   li {
     font-size: 1rem;

@@ -1,0 +1,23 @@
+.scrollToTop {
+  position: fixed;
+  bottom: 30px;
+  left: 30px;
+  width: 45px;
+  height: 45px;
+  border: none;
+  border-radius: 50%;
+  background: #1ea5ff;
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+  transition: all 0.3s ease;
+  z-index: 999;
+
+  &:hover {
+    background: darken(#1ea5ff, 10%);
+    transform: translateY(-4px);
+  }
+}

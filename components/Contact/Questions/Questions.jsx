@@ -24,7 +24,7 @@ function Questions() {
         <section className={styles.section} id="faq">
             {/* <Container> */}
                 <div className={styles.container}>
-                    <div className={styles.contentSide}>
+                    <div className={styles.contentSide} data-aos="fade-right" data-aos-duration="1000">
                         <h2>{t("title")}</h2>
                         <div className={styles.faqList}>
                             {faqs.map((item, i) => (
@@ -49,7 +49,7 @@ function Questions() {
                         </div>
                     </div>
 
-                    <div className={styles.imageSide}>
+                    <div className={styles.imageSide} data-aos="fade-left" data-aos-duration="1000">
                         <Image src={faqImage} alt="FAQ illustration" fill />
                         <div className={styles.badge}>
                             {/* <span>{t("badge")}</span> */}

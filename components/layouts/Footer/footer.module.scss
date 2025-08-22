@@ -1,7 +1,9 @@
 .footer {
-  background: #07111e;
-  color: #c7c7c7;
-  padding: 4rem 2rem 2rem;
+  background: $light;
+  color: $secondary;
+  padding: 4rem 0 2rem;
+  border-top-right-radius: 40px;
+  border-top-left-radius: 40px;
 
   .container {
     max-width: 1200px;
@@ -9,18 +11,20 @@
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
     gap: 2.5rem;
+    // background-image: url(../../../public/images/backdrop.webp);
   }
 
   .col {
     h2.logo {
       font-size: 1.8rem;
       font-weight: 700;
-      color: #fff;
+      color: $primary;
       margin-bottom: 1rem;
+      
     }
 
     h3 {
-      color: #fff;
+      color: $primary;
       font-size: 1.2rem;
       margin-bottom: 1rem;
       position: relative;
@@ -61,7 +65,7 @@
         padding: 6px;
         border-radius: 50%;
         background: rgba(255, 255, 255, 0.08);
-        color: #fff;
+        color: $primary;
         cursor: pointer;
         transition: all 0.3s ease;
 
@@ -97,12 +101,25 @@
     border-top: 1px solid rgba(255, 255, 255, 0.1);
     text-align: center;
     font-size: 0.85rem;
-    color: #aaa;
+    color: $secondary;
+    border-top: 1px solid $blue_gray;
 
     span {
       display: block;
       margin-top: 0.5rem;
       color: #1ea5ff;
     }
+  }
+}
+.contactInfo li {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+
+  svg {
+    width: 18px;
+    height: 18px;
+    flex-shrink: 0; 
+    color: #1ea5ff;
   }
 }

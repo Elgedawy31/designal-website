@@ -5,6 +5,7 @@ import HeroSwiper from "./swiper/Swiper";
 import FadeIn from "@/components/Animation/FadeIn";
 import SlideInLeft from "@/components/Animation/SlideIn";
 import { useTranslations } from "next-intl";
+import Link from "next/link";
 
 export default function Hero() {
   const t = useTranslations("Hero");
@@ -18,23 +19,22 @@ export default function Hero() {
       <div className={styles.section__content}>
         <Container screen>
           <div className={styles.textLayer}>
-            <SlideInLeft delay={0}>
-              <h1 id="hero-heading">
-                Your Trusted <span className={styles.outline}>Construction</span> Partner
+              <h1 id="hero-heading" data-aos="fade-left" data-aos-duration="1000">
+                DESIGNAL ENGINEERING 
+                {/* // <span className={styles.outline}>Construction</span> 
+                Partner */}
               </h1>
-              <p>
+              <p data-aos="fade-left" data-aos-duration="1000">
                 {t("description")}
               </p>
-            </SlideInLeft>
 
-            <SlideInLeft delay={.5}>
-              <div className={styles.ctaButtons}>
-                <button
+              <div className={styles.ctaButtons} data-aos="fade-left" data-aos-duration="1500">
+                <Link href={"/contact/#form"}
                   className={styles.primaryBtn}
                   aria-label="Work with us"
                 >
                   {t("workBtn")}
-                </button>
+                </Link>
 
                 {/* <button
                   className={styles.playBtn}
@@ -43,7 +43,6 @@ export default function Hero() {
                   <Play aria-hidden="true" />
                 </button> */}
               </div>
-            </SlideInLeft>
           </div>
         </Container>
       </div>
