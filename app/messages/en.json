@@ -161,7 +161,9 @@
       "address": "Samir Abd El-Raouf, Al Manteqah Al Thamenah, Nasr City, Cairo, Egypt 2nd Floor, Al-Mottaheda Tower, KFS, Egypt",
       "phone": "+20 15 5865 1040",
       "email": "contactus@designal.cc",
-      "hours": "Sat – Thu : 9am to 5am"
+      "hours": "Sat – Thu : 9am to 5am",
+      "working__hours": "Working hours",
+      "contact_us": "Contact Us"
     },
     "copy": "All Rights Reserved. "
   }

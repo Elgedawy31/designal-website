@@ -2,10 +2,12 @@
 import { useState, useEffect, useRef } from "react";
 import { MessageCircle, Phone, Clock, Plus, X } from "lucide-react";
 import styles from "./floating.module.scss";
+import { useTranslations } from "next-intl";
 
 export default function FloatingContact() {
   const [open, setOpen] = useState(false);
   const [showHours, setShowHours] = useState(false);
+  const t = useTranslations("Footer.contact")
   const ref = useRef();
 
   useEffect(() => {
@@ -26,13 +28,13 @@ export default function FloatingContact() {
       action: () => window.open("https://wa.me/201501060885", "_blank"),
     },
     {
-      label: "Contact Us",
+      label: t("contact_us"),
       icon: <Phone size={20} />,
       link: "/contact/#form",
       action: () => (window.location.href = "/contact/#form"),
     },
     {
-      label: "Working Hours",
+      label: t("working__hours"),
       icon: <Clock size={20} />,
       link: "#hours",
       action: () => setShowHours(true),
@@ -62,10 +64,9 @@ export default function FloatingContact() {
       {showHours && (
         <div className={styles.modalOverlay} onClick={() => setShowHours(false)}>
           <div className={styles.modal} onClick={(e) => e.stopPropagation()}>
-            <h3>Working Hours</h3>
+            <h3>{t("working__hours")}</h3>
             <ul>
-              <li>Sat – Thu: 9:00 AM – 5:00 AM</li>
-              <li>Friday: Closed</li>
+              <li>{t("hours")}</li>
             </ul>
             <button className={styles.closeBtn} onClick={() => setShowHours(false)}>
               Close
