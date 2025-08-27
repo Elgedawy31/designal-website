@@ -36,4 +36,6 @@ all assets are inside this folder like images and fonts
 "styles 📁"
 you can find the main style file here
 
+## THIS IS A DYNAMIC WEB-APP "SO YOU CANT MAKE A STATIC FOLDER AS AN OUTPUT OR BUILD"
+
 
