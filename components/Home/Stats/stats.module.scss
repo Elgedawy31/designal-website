@@ -5,6 +5,7 @@
   background-size: cover;
   background-position: bottom right;
   background-attachment: fixed;
+  overflow: hidden;
   
   &>div{
     color: $light;

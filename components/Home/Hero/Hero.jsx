@@ -6,8 +6,11 @@ import FadeIn from "@/components/Animation/FadeIn";
 import SlideInLeft from "@/components/Animation/SlideIn";
 import { useTranslations } from "next-intl";
 import Link from "next/link";
+import { useLocale } from 'next-intl';
+
 
 export default function Hero() {
+  const locale = useLocale();
   const t = useTranslations("Hero");
 
   return (
@@ -20,7 +23,7 @@ export default function Hero() {
         <Container screen>
           <div className={styles.textLayer}>
               <h1 id="hero-heading" data-aos="fade-left" data-aos-duration="1000">
-                DESIGNAL ENGINEERING 
+                {t("company")}
                 {/* // <span className={styles.outline}>Construction</span> 
                 Partner */}
               </h1>
@@ -29,7 +32,7 @@ export default function Hero() {
               </p>
 
               <div className={styles.ctaButtons} data-aos="fade-left" data-aos-duration="1500">
-                <Link href={"/contact/#form"}
+                <Link href={`${locale}/#about`}
                   className={styles.primaryBtn}
                   aria-label="Work with us"
                 >

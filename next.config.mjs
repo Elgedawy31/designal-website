@@ -11,7 +11,6 @@ const nextConfig = {
     additionalData: `$primary: #031B3F; $secondary: #1f54a2;$cyan: #0f8edf; $light:#FFF;$blue_gray: #031b3fb3; $gray: #aaa ;$trans: .3s;`,
   },
   images: {
-    domains: ['placehold.co'],
     unoptimized: true,
   },
 };

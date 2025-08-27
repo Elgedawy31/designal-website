@@ -5,12 +5,13 @@ import Questions from "@/components/Contact/Questions/Questions";
 import { useTranslations } from "next-intl";
 
 export default function Contact() {
-  const t = useTranslations("ContactPage")
+  const t = useTranslations("ContactPage");
 
   return (
     <>
       <SubHeader title={t("title")} description={t("description")}/>
-      <Cards />
+      {/* this section is for communication cards it works you can uncomment it i have made this comment in 8/25/2025 */}
+      {/* <Cards /> */}
       <Questions />
       <Form />
     </>

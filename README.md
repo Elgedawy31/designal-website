@@ -1,36 +1,39 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).
+I've Made This Website from Scratch for Designal Engineering Company without any out source code .
 
 ## Getting Started
+you can start by using :arrow_down:
 
-First, run the development server:
+"npm run dev"
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+## Important Notes
+you will find style varibles in next.config.mjs file you will find it in root path
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+"/next.config.mjs"
+you will find that export : standalone witch means this website is a nodejs and its not a static wibsite 
 
-You can start editing the page by modifying `app/page.js`. The page auto-updates as you edit the file.
+"/middleware.js"
+this file works for 'Translation' useing i18n
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+&& about translation you will find ar.json and en.json on this path "/app/messages/{files here}"
+and this folder i18n that has this path "/app/i18n/" inside it 2 files that works with i18n 🔽
+        first one is "request.js" its job to make the site path throw the translation files """""DYNAMICLY"""" 
+                whitch means this is not  static website
+        seconed one is "routing.js"
+                it contains all dynamic routes like "ar and en"
 
-## Learn More
+"[locale] 📁"
+all pages are inside this folder
 
-To learn more about Next.js, take a look at the following resources:
+"components 📁"
+all components are inside this folder
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+"data 📁"
+i didnt continue this folder but it had to be the main store of data 
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+"public 📁"
+all assets are inside this folder like images and fonts
 
-## Deploy on Vercel
+"styles 📁"
+you can find the main style file here
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.

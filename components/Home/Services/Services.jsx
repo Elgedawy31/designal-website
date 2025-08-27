@@ -1,14 +1,18 @@
 "use client";
-import { useState } from "react";
+import { useCallback, useState } from "react";
 import styles from "./services.module.scss";
 import SectionsHead from "@/components/Headers/sections/Sections";
-import { BookAlert, Cable, DraftingCompass, Gamepad, Hammer, Handshake, PaintbrushVertical, Wrench } from "lucide-react";
 import { useTranslations } from "next-intl";
+import { BookAlert, Cable, DraftingCompass, Gamepad, Hammer, Handshake, PaintbrushVertical, Wrench } from "lucide-react";
+import { usePathname } from "next/navigation";
 
 
-export default function Services() {
+
+export default function Services(props) {
+  const pathname = usePathname();
   const [activeIndex, setActiveIndex] = useState(0);
-  const t = useTranslations("Services")
+  const t = useTranslations("Services");
+  console.log("**",pathname)
   const servicesData = [
     {
       icon: <PaintbrushVertical />,
@@ -40,20 +44,6 @@ export default function Services() {
     },
     {
       icon: <Cable />,
-      title: t("service3"),
-      description: t("description3"),
-      header: t("service3__title"),
-      // content: t("content3"),
-      list: [
-        t("s3_1"),
-        t("s3_2"),
-        t("s3_3"),
-        t("s3_4"),
-        t("s3_5"),
-      ]
-    },
-    {
-      icon: <Wrench />,
       title: t("service4"),
       description: t("description4"),
       header: t("service4__title"),
@@ -67,7 +57,7 @@ export default function Services() {
       ]
     },
     {
-      icon: <DraftingCompass />,
+      icon: <Wrench />,
       title: t("service5"),
       description: t("description5"),
       header: t("service5__title"),
@@ -81,7 +71,21 @@ export default function Services() {
       ]
     },
     {
-      icon: <Handshake />,
+      icon: <BookAlert />,
+      title: t("service3"),
+      description: t("description3"),
+      header: t("service3__title"),
+      // content: t("content3"),
+      list: [
+        t("s3_1"),
+        t("s3_2"),
+        t("s3_3"),
+        t("s3_4"),
+        t("s3_5"),
+      ]
+    },
+    {
+      icon: <DraftingCompass />,
       title: t("service6"),
       description: t("description6"),
       header: t("service6__title"),
@@ -96,7 +100,7 @@ export default function Services() {
       ]
     },
     {
-      icon: <BookAlert />,
+      icon: <Handshake />,
       title: t("service7"),
       description: t("description7"),
       header: t("service7__title"),
@@ -110,6 +114,19 @@ export default function Services() {
     },
   ];
 
+  const ContentBox = useCallback(() => {
+    return (
+      <div className={styles.contentBox}>
+        <h2 data-aos="fade-left" data-aos-duration="1000"><span>{servicesData[activeIndex].title}</span> {servicesData[activeIndex].icon}</h2>
+        <p data-aos="fade-left" data-aos-duration="1300">{servicesData[activeIndex].header}</p>
+        <ul className={styles.detailList}>
+          {servicesData[activeIndex].list.map((item, index) => (
+            <li key={index} data-aos="fade-left" data-aos-duration={`${(index * 500) + 1000}`}>{item}</li>
+          ))}
+        </ul>
+      </div>)
+  }, [activeIndex])
+
   return (
     <section className={styles.servicesSection} id="services">
 
@@ -122,16 +139,15 @@ export default function Services() {
 
       {/* Left Menu Box */}
       <div className={`${styles.contentBox} ${styles.darkBox}`}>
-        <h2  data-aos="fade-left" data-aos-duration="1000">{t("title")}</h2>
-        <p  data-aos="fade-left" data-aos-duration="1000">
+        <h2 data-aos="fade-left" data-aos-duration="1000">{t("title")}</h2>
+        <p data-aos="fade-left" data-aos-duration="1000">
           {/* this comment for Dynamic description you can uncomment it and it will work */}
           {/* {servicesData[activeIndex].description} */}
           {t("slogan")}
         </p>
-        <ul className={styles.menuList}>
+        <ul className={styles.menuList} data-aos="fade-left" data-aos-duration="1000">
           {servicesData.map((service, index) => (
             <li
-              data-aos="fade-left" data-aos-duration={`${(index * 100) + 1000}`}
               key={index}
               className={activeIndex === index ? styles.active : ""}
               onClick={() => setActiveIndex(index)}
@@ -144,15 +160,8 @@ export default function Services() {
       </div>
 
       {/* Right Content Box */}
-      <div className={styles.contentBox}>
-        <h2 data-aos="fade-left" data-aos-duration="1000"><span>{servicesData[activeIndex].title}</span> {servicesData[activeIndex].icon}</h2>
-        <p data-aos="fade-left" data-aos-duration="1000">{servicesData[activeIndex].header}</p>
-        <ul className={styles.detailList}>
-          {servicesData[activeIndex].list.map((item, index) => (
-            <li key={index} data-aos="fade-left" data-aos-duration={`${(index * 100) + 1000}`}>{item}</li>
-          ))}
-        </ul>
-      </div>
+      <ContentBox />
+
     </section>
   );
 }

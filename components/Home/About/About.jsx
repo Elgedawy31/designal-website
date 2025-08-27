@@ -12,11 +12,13 @@ import mission from "@/public/images/mission.webp"
 import vission from "@/public/images/vission.webp"
 import team from "@/public/images/team.webp"
 import { CheckCircle } from "lucide-react";
-
+import { useLocale } from 'next-intl';
+import Link from "next/link";
 
 gsap.registerPlugin(ScrollTrigger);
 
 function About() {
+  const locale = useLocale();
   const sectionRef = useRef(null);
   const t = useTranslations("About");
 
@@ -96,7 +98,7 @@ function About() {
                 </div>
 
                 <div className={styles.servicesBtn} data-aos="fade-in" data-aos-duration="2000">
-                  <a href="#services">{t("services")}</a>
+                  <Link href={`/${locale}/#services`}>{t("services")}</Link>
                 </div>
               </div>
             </div>

@@ -6,8 +6,11 @@ import Image from "next/image";
 import logo from "@/public/images/logo.webp"
 import { useTranslations } from "next-intl";
 import Link from "next/link";
+import { useLocale } from 'next-intl';
+
 
 function Footer() {
+  const locale = useLocale();
   const t = useTranslations("Footer");
   const ts = useTranslations("Services");
 
@@ -16,7 +19,7 @@ function Footer() {
   }
 
   return (
-    <footer className={styles.footer} dir="ltr">
+    <footer className={styles.footer}>
       <div className={styles.container}>
         {/* Column 1 */}
         <div className={styles.col}>
@@ -39,13 +42,13 @@ function Footer() {
         <div className={styles.col}>
           <h3>{t("solutionsTitle")}</h3>
           <ul>
-            <li>- {ts("service1")}</li>
-            <li>- {ts("service2")}</li>
-            <li>- {ts("service3")}</li>
-            <li>- {ts("service4")}</li>
-            <li>- {ts("service5")}</li>
-            <li>- {ts("service6")}</li>
-            <li>- {ts("service7")}</li>
+            <li><Link href={`/${locale}/#services`}>- {ts("service1")}</Link></li>
+            <li><Link href={`/${locale}/#services`}>- {ts("service2")}</Link></li>
+            <li><Link href={`/${locale}/#services`}>- {ts("service3")}</Link></li>
+            <li><Link href={`/${locale}/#services`}>- {ts("service4")}</Link></li>
+            <li><Link href={`/${locale}/#services`}>- {ts("service5")}</Link></li>
+            <li><Link href={`/${locale}/#services`}>- {ts("service6")}</Link></li>
+            <li><Link href={`/${locale}/#services`}>- {ts("service7")}</Link></li>
           </ul>
         </div>
 
@@ -53,11 +56,11 @@ function Footer() {
         <div className={styles.col}>
           <h3>{t("quickLinksTitle")}</h3>
           <ul>
-            <li><Link href={"#about"}> - {t("quickLinks.about")} </Link></li>
+            <li><Link href={`/${locale}/#about`}> - {t("quickLinks.about")} </Link></li>
             {/* <li>- {t("quickLinks.news")}</li> */}
-            <li><Link href={"/"}> - {t("quickLinks.testimonials")}</Link></li>
-            <li><Link href={"/contact"}> - {t("quickLinks.quote")}</Link></li>
-            <li><Link href={"/contact/#faq"}> - {t("quickLinks.faq")}</Link></li>
+            <li><Link href={`/${locale}`}> - {t("quickLinks.testimonials")}</Link></li>
+            <li><Link href={`/${locale}/contact`}> - {t("quickLinks.quote")}</Link></li>
+            <li><Link href={`/${locale}/contact/#faq`}> - {t("quickLinks.faq")}</Link></li>
             <li>- {t("quickLinks.terms")}</li>
           </ul>
         </div>
