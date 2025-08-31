@@ -78,7 +78,7 @@ export default async function RootLayout({ children, params }) {
         messages={messages}
         timeZone="UTC"
       >
-        <body className={locale === "ar" ? alexandria.variable : nexa.variable}>
+        <body  className={locale === "ar" ? alexandria.className : nexa.className}>
           <Header />
           <main>
             <AOSProvider>

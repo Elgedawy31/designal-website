@@ -30,8 +30,8 @@ function Footer() {
           {/* <a href="#" className={styles.readMore}>{t("readMore")}</a> */}
           <div className={styles.socials}>
             <FaWhatsapp onClick={() => openScial("https://wa.me/201501060885")} size={20} />
-            <FaInstagram onClick={() => openScial("https://www.instagram.com/domapphub/")} size={20} />
-            <FaXTwitter onClick={() => openScial("https://x.com/DomAppHub")} size={20} />
+            {/* <FaInstagram onClick={() => openScial("https://www.instagram.com/domapphub/")} size={20} /> */}
+            {/* <FaXTwitter onClick={() => openScial("https://x.com/DomAppHub")} size={20} /> */}
             <FaLinkedinIn onClick={() => openScial("https://www.linkedin.com/company/domapphub/")} size={20} />
             <FaFacebookF onClick={() => openScial("https://www.facebook.com/profile.php?id=61562183760906")} size={20} />
             <FaYoutube onClick={() => openScial("https://www.youtube.com/@DomAppHub")} size={20} />
@@ -42,13 +42,47 @@ function Footer() {
         <div className={styles.col}>
           <h3>{t("solutionsTitle")}</h3>
           <ul>
-            <li><Link href={`/${locale}/#services`}>- {ts("service1")}</Link></li>
-            <li><Link href={`/${locale}/#services`}>- {ts("service2")}</Link></li>
-            <li><Link href={`/${locale}/#services`}>- {ts("service3")}</Link></li>
-            <li><Link href={`/${locale}/#services`}>- {ts("service4")}</Link></li>
-            <li><Link href={`/${locale}/#services`}>- {ts("service5")}</Link></li>
-            <li><Link href={`/${locale}/#services`}>- {ts("service6")}</Link></li>
-            <li><Link href={`/${locale}/#services`}>- {ts("service7")}</Link></li>
+            <li>
+              <Link href={`/${locale}?active=design#services`}>
+                - {ts("service1")}
+              </Link>
+            </li>
+
+            <li>
+              <Link href={`/${locale}?active=construction#services`}>
+                - {ts("service2")}
+              </Link>
+            </li>
+
+            <li>
+              <Link href={`/${locale}?active=training#services`}>
+                - {ts("service3")}
+              </Link>
+            </li>
+
+            <li>
+              <Link href={`/${locale}?active=cabling#services`}>
+                - {ts("service4")}
+              </Link>
+            </li>
+
+            <li>
+              <Link href={`/${locale}?active=maintenance#services`}>
+                - {ts("service5")}
+              </Link>
+            </li>
+
+            <li>
+              <Link href={`/${locale}?active=planning#services`}>
+                - {ts("service6")}
+              </Link>
+            </li>
+
+            <li>
+              <Link href={`/${locale}?active=consulting#services`}>
+                - {ts("service7")}
+              </Link>
+            </li>
           </ul>
         </div>
 
@@ -69,9 +103,12 @@ function Footer() {
         <div className={styles.col}>
           <h3>{t("contactTitle")}</h3>
           <ul className={styles.contactInfo}>
-            <li><MapPin size={18} /> {t("contact.address")}</li>
-            <li><Phone size={18} /> {t("contact.phone")}</li>
-            <li><Mail size={18} /> {t("contact.email")}</li>
+            <li><MapPin size={18} /> <ul><li>{t("contact.address1")}</li><li>{t("contact.address2")}</li></ul></li>
+            <li><Phone size={18} /> <span dir="ltr">{t("contact.phone")}</span></li>
+            <li>
+              <Mail size={18} />
+              <a href={`mailto:${t("contact.email")}`}>{t("contact.email")}</a>
+            </li>
             <li><Clock size={18} /> {t("contact.hours")}</li>
           </ul>
         </div>

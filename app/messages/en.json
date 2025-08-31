@@ -5,7 +5,7 @@
   "Hero": {
     "company": "DESIGNAL ENGINEERING ",
     "title": "DESIGNAL ENGINEERING <span>Construction</span> Partner",
-    "description": "From Concept to Construction… With You Every Step",
+    "description": "From Concept to Construction, With You Every Step.",
     "workBtn": "Work With Us",
     "playBtn": "Play company introduction video"
   },
@@ -16,14 +16,14 @@
     "Contact": "Contact"
   },
   "About": {
-    "title": "ًWe turn engineering challenges into practical, buildable solutions.",
+    "title": "We turn engineering challenges into practical, buildable solutions.",
     "subTitle": "About DESIGNAL ENGINEERING",
-    "description1": "We are a specialized engineering design office focused on delivering precise, code-compliant, and cost-efficient designs for reinforced concrete buildings across Saudi Arabia and beyond.",
+    "description1": "We craft innovative, code-compliant, and cost-efficient engineering designs that bring reinforced concrete and steel structures to life—anywhere in the world.",
     "description2": "Whether your project is residential, commercial, or industrial—we provide full architectural, structural, electrical, and mechanical designs that align with your vision, budget, and timeline.",
     "mission": "Our Mission",
-    "mission_description": "We are committed to delivering high-quality, cost-efficient, and code-compliant design solutions that meet both local and international standards.",
+    "mission_description": "We deliver innovative, high-quality, and cost-efficient design solutions—fully compliant with international codes and standards such as ACI, AISC, and BS—ensuring safety, precision, and lasting value worldwide.",
     "vision": "Our Vision",
-    "vision_description": "To become a trusted leader in smart and sustainable design solutions for reinforced concrete buildings throughout Saudi Arabia and the region.",
+    "vision_description": "To Become the global benchmark for smart and sustainable structural design in reinforced concrete and steel structures.",
     "team": "Our Team",
     "team_description": "Our team brings together seasoned architects, structural engineers, and MEP specialists who work in harmony to deliver cohesive, buildable, and innovative design solutions. Every member is committed to precision, quality, and understanding the unique requirements of each client to ensure project success from concept to execution. ",
     "services": "Explore Our Services"
@@ -38,7 +38,6 @@
     "service6": "Shop Drawings",
     "service7": "Engineering Supervision",
     "slogan": "From concept to reality, we engineer every detail, crafting solutions that stand the test of time",
-
     "description1": "Complete façade and interior design with full architectural drawings tailored to client needs and code compliance.",
     "description2": "Reinforced concrete and steel  design (foundations, slabs, beams, etc.) with structural calculations per SBC Codes or ACI&AISC360.",
     "description3": "Design of lighting, power, wiring, and panels with safety code compliance.",
@@ -53,57 +52,50 @@
     "service5__title": "We provide sustainable mechanical design solutions for comfortable and efficient building environments",
     "service6__title": "Execution-ready drawings tailored for contractors and site teams",
     "service7__title": "Professional site supervision to ensure smooth project execution",
-
     "s1_1": "Full facade and internal design solutions",
     "s1_2": "3D modeling and visualization",
     "s1_3": "Space planning tailored to client needs",
     "s1_4": "Complete architectural drawings (plans, elevations, sections)",
     "s1_5": "Compliance with local codes and design objectives",
-
     "s2_1": "Structural analysis and calculations using trusted engineering softwares",
     "s2_2": "Design of substructure and superstructure systems",
     "s2_3": "3D structural modeling",
     "s2_4": "Compliance with SBC, ACI, and AISC standards",
     "s2_5": "Optimized structural solutions for each project",
-
     "s3_1": "3D BIM modeling for architectural, structural, and MEP systems",
     "s3_2": "Clash detection and resolution between disciplines",
     "s3_3": "Quantity take-off and material estimation",
     "s3_4": "Coordination with contractors and consultants",
     "s3_5": "Improved construction documentation and efficiency",
-
     "s4_1": "Power and lighting system design",
     "s4_2": "Panel schedules, wiring, and grounding systems",
     "s4_3": "Low-current systems (data, fire alarm, security)",
     "s4_4": "Energy efficiency planning",
     "s4_5": "Full compliance with electrical safety codes",
-
     "s5_1": "HVAC system design (heating, ventilation, air conditioning) and calculations",
     "s5_2": "Plumbing and drainage systems",
     "s5_3": "Firefighting system layouts",
     "s5_4": "Gas and mechanical networks",
     "s5_5": "Eco-friendly and code-compliant systems",
-    
     "s6_1": "Architectural shop drawings (finishes, ceilings, furniture layouts, etc)",
     "s6_2": "Reinforcement detailing for concrete works",
     "s6_3": "Structural steel fabrication and assembly details",
     "s6_4": "Power and lighting installation layouts",
     "s6_5": "cable routing, panel schedules, grounding systems, and low-current networks for accurate and coordinated installation",
     "s6_6": "Mechanical networks for HVAC, plumbing, and firefighting",
-
     "s7_1": "Periodic site visits and inspections",
     "s7_2": "Ensuring construction matches approved drawings and standards",
     "s7_3": "Reporting to clients and contractors",
     "s7_4": "Verifying material compliance and workmanship quality"
   },
   "Stats": {
-    "title": "Leading the way in building and civil construction",
+    "title": "Shaping tomorrow’s building and civil construction",
     "projects": "Project Completed",
     "workers": "Team Members",
     "award": "Clients"
   },
   "Note": {
-    "title": "PLAN SMARTER WITH US",
+    "title": "Every great structure begins with the right advice, Reach out today and let our experts guide you.",
     "btn": "Get A Consultation"
   },
   "ContactPage": {
@@ -117,8 +109,8 @@
     "number": "+20 15 5865 1040",
     "mail": "Write Us",
     "email": "contactus@designal.cc",
-    "subtitle": "Contact Information",
-    "title": "CONTACT US TODAY -- AND LET’S BRING -- YOUR VISION TO LIFE",
+    "subtitle": "CONTACT US",
+    "title": "LET'S BRING YOUR VISION TO LIFE",
     "social": "Social",
     "form": {
       "heading": "Send us a message",
@@ -166,7 +158,8 @@
     },
     "contactTitle": "Get In Touch",
     "contact": {
-      "address": "Samir Abd El-Raouf, Al Manteqah Al Thamenah, Nasr City, Cairo, Egypt 2nd Floor, Al-Mottaheda Tower, KFS, Egypt",
+      "address1": "Cairo Branch — Samir Abd El-Raouf, Al Manteqah Al Thamenah, Nasr City, Cairo, Egypt",
+      "address2": "Kafr El-Sheikh Branch — 2nd Floor, Al-Mottaheda Tower, Kafr El-Sheikh, Egypt",
       "phone": "+20 15 5865 1040",
       "email": "contactus@designal.cc",
       "hours": "Sat – Thu : 9am to 5pm",

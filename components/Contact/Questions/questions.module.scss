@@ -45,9 +45,9 @@
     }
 
     .contentSide {
-        display: flex;
-        flex-direction: column;
-        justify-content: center;
+        // display: flex;
+        // flex-direction: column;
+        // justify-content: center;
 
         h2 {
             font-size: 2rem;
@@ -68,7 +68,7 @@
             margin-bottom: 15px;
             box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
             overflow: hidden;
-            transition: all 0.3s ease;
+            // transition: all 0.3s ease;
 
             &.active {
                 .answer {
@@ -92,7 +92,7 @@
                 align-items: center;
                 background: #f1f1f1;
                 color: $primary;
-                transition: all 0.3s ease;
+                // transition: all 0.3s ease;
 
                 &:hover {
                     background: rgba($secondary, 0.1);

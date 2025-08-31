@@ -9,7 +9,7 @@ import faqImage from "@/public/images/building_drop.webp"
 
 function Questions() {
     const t = useTranslations("FAQ")
-    const [activeIndex, setActiveIndex] = useState(null)
+    const [activeIndex, setActiveIndex] = useState(0)
 
     const toggle = (index) => {
         setActiveIndex(activeIndex === index ? null : index)
@@ -39,7 +39,6 @@ function Questions() {
                                             style={{
                                                 transform:
                                                     activeIndex === i ? "rotate(180deg)" : "rotate(0)",
-                                                transition: "transform 0.3s ease",
                                             }}
                                         />
                                     </div>
