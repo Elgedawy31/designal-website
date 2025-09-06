@@ -52,41 +52,41 @@
     "service5__title": "We provide sustainable mechanical design solutions for comfortable and efficient building environments",
     "service6__title": "Execution-ready drawings tailored for contractors and site teams",
     "service7__title": "Professional site supervision to ensure smooth project execution",
-    "s1_1": "Full facade and internal design solutions",
-    "s1_2": "3D modeling and visualization",
-    "s1_3": "Space planning tailored to client needs",
-    "s1_4": "Complete architectural drawings (plans, elevations, sections)",
-    "s1_5": "Compliance with local codes and design objectives",
-    "s2_1": "Structural analysis and calculations using trusted engineering softwares",
-    "s2_2": "Design of substructure and superstructure systems",
-    "s2_3": "3D structural modeling",
-    "s2_4": "Compliance with SBC, ACI, and AISC standards",
-    "s2_5": "Optimized structural solutions for each project",
-    "s3_1": "3D BIM modeling for architectural, structural, and MEP systems",
-    "s3_2": "Clash detection and resolution between disciplines",
-    "s3_3": "Quantity take-off and material estimation",
-    "s3_4": "Coordination with contractors and consultants",
-    "s3_5": "Improved construction documentation and efficiency",
-    "s4_1": "Power and lighting system design",
-    "s4_2": "Panel schedules, wiring, and grounding systems",
-    "s4_3": "Low-current systems (data, fire alarm, security)",
-    "s4_4": "Energy efficiency planning",
-    "s4_5": "Full compliance with electrical safety codes",
-    "s5_1": "HVAC system design (heating, ventilation, air conditioning) and calculations",
-    "s5_2": "Plumbing and drainage systems",
-    "s5_3": "Firefighting system layouts",
-    "s5_4": "Gas and mechanical networks",
-    "s5_5": "Eco-friendly and code-compliant systems",
-    "s6_1": "Architectural shop drawings (finishes, ceilings, furniture layouts, etc)",
-    "s6_2": "Reinforcement detailing for concrete works",
-    "s6_3": "Structural steel fabrication and assembly details",
-    "s6_4": "Power and lighting installation layouts",
-    "s6_5": "cable routing, panel schedules, grounding systems, and low-current networks for accurate and coordinated installation",
-    "s6_6": "Mechanical networks for HVAC, plumbing, and firefighting",
-    "s7_1": "Periodic site visits and inspections",
-    "s7_2": "Ensuring construction matches approved drawings and standards",
-    "s7_3": "Reporting to clients and contractors",
-    "s7_4": "Verifying material compliance and workmanship quality"
+    "s1_1": "Full facade and internal design solutions.",
+    "s1_2": "3D modeling and visualization.",
+    "s1_3": "Space planning tailored to client needs.",
+    "s1_4": "Complete architectural drawings (plans, elevations, sections).",
+    "s1_5": "Compliance with local codes and design objectives.",
+    "s2_1": "Structural analysis and calculations using trusted engineering softwares.",
+    "s2_2": "Design of substructure and superstructure systems.",
+    "s2_3": "3D structural modeling.",
+    "s2_4": "Compliance with SBC, ACI, and AISC standards.",
+    "s2_5": "Optimized structural solutions for each project.",
+    "s3_1": "3D BIM modeling for architectural, structural, and MEP systems.",
+    "s3_2": "Clash detection and resolution between disciplines.",
+    "s3_3": "Quantity take-off and material estimation.",
+    "s3_4": "Coordination with contractors and consultants.",
+    "s3_5": "Improved construction documentation and efficiency.",
+    "s4_1": "Power and lighting system design.",
+    "s4_2": "Panel schedules, wiring, and grounding systems.",
+    "s4_3": "Low-current systems (data, fire alarm, security).",
+    "s4_4": "Energy efficiency planning.",
+    "s4_5": "Full compliance with electrical safety codes.",
+    "s5_1": "HVAC system design (heating, ventilation, air conditioning) and calculations.",
+    "s5_2": "Plumbing and drainage systems.",
+    "s5_3": "Firefighting system layouts.",
+    "s5_4": "Gas and mechanical networks.",
+    "s5_5": "Eco-friendly and code-compliant systems.",
+    "s6_1": "Architectural shop drawings (finishes, ceilings, furniture layouts, etc).",
+    "s6_2": "Reinforcement detailing for concrete works.",
+    "s6_3": "Structural steel fabrication and assembly details.",
+    "s6_4": "Power and lighting installation layouts.",
+    "s6_5": "cable routing, panel schedules, grounding systems, and low-current networks for accurate and coordinated installation.",
+    "s6_6": "Mechanical networks for HVAC, plumbing, and firefighting.",
+    "s7_1": "Periodic site visits and inspections.",
+    "s7_2": "Ensuring construction matches approved drawings and standards.",
+    "s7_3": "Reporting to clients and contractors.",
+    "s7_4": "Verifying material compliance and workmanship quality."
   },
   "Stats": {
     "title": "Shaping tomorrow’s building and civil construction",
@@ -158,8 +158,8 @@
     },
     "contactTitle": "Get In Touch",
     "contact": {
-      "address1": "Cairo Branch — Samir Abd El-Raouf, Al Manteqah Al Thamenah, Nasr City, Cairo, Egypt",
-      "address2": "Kafr El-Sheikh Branch — 2nd Floor, Al-Mottaheda Tower, Kafr El-Sheikh, Egypt",
+      "address1": "Cairo — Samir Abd El-Raouf, Al Manteqah Al Thamenah, Nasr City, Cairo, Egypt",
+      "address2": "Kafr El-Sheikh — 2nd Floor, Al-Mottaheda Tower, Kafr El-Sheikh, Egypt",
       "phone": "+20 15 5865 1040",
       "email": "contactus@designal.cc",
       "hours": "Sat – Thu : 9am to 5pm",
@@ -167,5 +167,156 @@
       "contact_us": "Contact Us"
     },
     "copy": "All Rights Reserved. "
+  },
+  "Terms": {
+    "title": "Terms & Conditions",
+    "intro": "Welcome to our website. By accessing or using this site, you agree to comply with these Terms and Conditions. If you do not agree with any part of these terms, please do not use the site. Please read the following terms carefully, as they govern your use of the services and content provided on this site.",
+    "acceptableUse": {
+      "title": "Acceptable Use & Age Requirement",
+      "text": "You agree to use the website only for lawful purposes and in a manner that does not infringe on the rights of or restrict or inhibit the use of this site by any third party. Use of the site is limited to individuals who are at least 18 years old, or minors with the consent of a legal guardian."
+    },
+    "intellectualProperty": {
+      "title": "Intellectual Property",
+      "text": "All content, design, layout, graphics, and data on this website are protected by applicable intellectual property laws. We (the site owner) own or have the rights to all materials on the site, and all such rights are reserved. Your use of the site does not grant you any ownership of or rights to any content or intellectual property on the site."
+    },
+    "license": {
+      "title": "License & Limited Use",
+      "text": "We grant you a personal, non-transferable, non-exclusive, limited license to access and use the materials on our website for your own personal, non-commercial viewing only. This license grant does not transfer ownership of any content, and under this license you may NOT:",
+      "list": {
+        "0": "Modify or copy the materials in any way.",
+        "1": "Use the materials for any commercial purpose or public display (whether commercial or non-commercial).",
+        "2": "Attempt to decompile or reverse-engineer any software contained on this website.",
+        "3": "Remove any copyright or proprietary notations from the materials.",
+        "4": "Transfer the materials to another person or 'mirror' the materials on any other server.",
+        "5": "Any unauthorized use of the content may violate copyright, trademark, and other laws."
+      }
+    },
+    "privacy": {
+      "title": "Privacy & Cookies",
+      "text": "As part of these Terms and Conditions, your use of this site is also subject to our Privacy Policy and Cookie Policy (which are incorporated herein by reference). Please review those policies to understand how we collect, use, and protect your information. By using the site, you consent to the handling of information as described in those policies."
+    },
+    "disclaimer": {
+      "title": "Disclaimer of Warranties",
+      "text": "The materials and content on this website are provided on an 'as is' and 'as available' basis. We make no warranties or representations of any kind, express or implied, about the accuracy, reliability, suitability, or completeness of the content on the site. To the fullest extent permitted by law, we disclaim all warranties, express or implied, including implied warranties of merchantability, fitness for a particular purpose, title, and non-infringement. Any reliance you place on information from the site is strictly at your own risk."
+    },
+    "liability": {
+      "title": "Limitation of Liability",
+      "text": "To the maximum extent permitted by law, in no event shall we or our affiliates, officers, employees, or suppliers be liable for any loss or damage arising out of or in connection with your use of (or inability to use) this website. This includes, without limitation, any direct, indirect, incidental, consequential, or punitive damages; any loss of data, profits, or business opportunity; or any business interruption, even if we have been advised of the possibility of such damages. Your sole remedy for dissatisfaction with the site or any content is to stop using the site."
+    },
+    "accuracy": {
+      "title": "Accuracy and Changes to Content",
+      "text": "The content on this website may include technical or typographical errors. We do not guarantee that any information on the site is accurate, complete, or current. We may make changes or updates to the content on this site at any time without notice. We are under no obligation to update information on the site, and we shall not be liable for any failure to update such information. It is your responsibility to verify any information obtained from the site before relying on it."
+    },
+    "links": {
+      "title": "External Links",
+      "text": "Our site may contain links to third-party websites or services that are not owned or controlled by us. These links are provided for convenience and do not signify our endorsement of the linked sites or their content. We have no control over, and assume no responsibility for, the content, privacy policies, or practices of any third-party websites. Use of any external link is at your own risk. We recommend that you review the terms and policies of any third-party site you visit."
+    },
+    "indemnification": {
+      "title": "Indemnification",
+      "text": "You agree to indemnify, defend, and hold harmless our company, its owners, directors, employees, affiliates, and partners from and against any and all claims, liabilities, damages, losses, or expenses (including reasonable attorneys’ fees) arising out of or in any way related to your use of the site, your violation of these Terms and Conditions, or your violation of any law or the rights of any third party. This provision will survive any termination of your access to the site."
+    },
+    "termination": {
+      "title": "Termination of Use",
+      "text": "We reserve the right, in our sole discretion, to suspend or terminate your access to all or part of the website at any time, with or without notice, for any reason (including if we believe you have violated these Terms and Conditions). Upon termination, your right to use the site will immediately cease. The restrictions imposed on you, the disclaimers, and the limitation of liabilities stated in these Terms will survive any such termination."
+    },
+    "modifications": {
+      "title": "Modifications to Terms",
+      "text": "We may revise or update these Terms and Conditions at any time without prior notice. Any changes are effective immediately upon posting to the website. It is your responsibility to review these Terms periodically for updates. By continuing to use the site after any changes, you agree to be bound by the revised Terms."
+    },
+    "law": {
+      "title": "Governing Law & Jurisdiction",
+      "text": "These Terms and Conditions are governed by and construed in accordance with the laws of the Arab Republic of Egypt (or the applicable jurisdiction of the website owner). You agree that any dispute arising out of or relating to these Terms or your use of the site shall be subject to the exclusive jurisdiction of the competent courts in that jurisdiction. By using the site, you consent to the jurisdiction and venue of such courts."
+    },
+    "compliance": {
+      "title": "Professional Compliance",
+      "text": "Our firm adheres to all relevant professional standards and regulations in the field of architectural and engineering services. However, the general information on this site may not always reflect the most current developments or laws in all regions and is not intended as a substitute for personalized professional advice."
+    },
+    "contact": {
+      "title": "Contact Information",
+      "text": "If you have any questions or concerns about these Terms and Conditions, please contact us at the following email:",
+      "email": "contactus@designal.cc",
+      "closing": "We will be happy to respond to your inquiries. Your continued use of the site indicates that you have read, understood, and agreed to these Terms and Conditions."
+    }
+  },
+  "privacy": {
+    "title": "Privacy Policy",
+    "intro": "At our company, we value your privacy and are committed to protecting your personal data. This Privacy Policy explains how we collect, use, disclose, and safeguard your personal information in compliance with applicable privacy laws, including the EU General Data Protection Regulation (GDPR). By using our website or engaging in our services, you agree to the practices described in this policy.",
+    "whoWeAre": "Who We Are: DESIGNAL ENGINEERING provider of architectural, structural, electrical, and mechanical design services. For the purposes of data protection laws, our company acts as the 'Data Controller' of the personal data collected via this website – meaning we determine the purposes and means of processing your personal data. If you have any questions about this policy or how we handle your information, please refer to the Contact Us section at the end of this policy for how to reach us.",
+    "dataWeCollectTitle": "Data We Collect",
+    "personalInformation": "Personal Information You Provide: For example, when you fill out a contact form or communicate with us, you may provide information such as your full name, email address, phone number, mailing address, and company or organization details (if applicable). Any information you voluntarily submit to us through the site (e.g., details about your project in a message) falls under this category.",
+    "dataCollectedAutomatically": "Data Collected Automatically: When you interact with our site, we automatically collect certain technical information about your visit. This can include your device’s IP address, browser type and version, device type and operating system, pages you visit on our site, the time and duration of your visits, and other usage details. We may also use cookies and similar tracking technologies to collect this information. (For more details on cookies, please see our Cookie Policy.)",
+    "serviceRelatedData": "Service-Related Data: If you engage us for our professional services or inquire about them, we may collect data related to your projects or requests. This includes any project specifications or requirements you share, budgets or timelines, and any communications records (such as emails, call notes, or meeting summaries) associated with your interactions with us. We keep such information to effectively manage our projects and respond to your inquiries.",
+    "howWeUseTitle": "How We Use Your Data",
+    "provideAndManageServices": "To Provide and Manage Services: We use your information to deliver the architectural and engineering services you request and to manage our contractual relationship with you. For instance, we will use your contact and project details to develop proposals, perform the requested design work, and coordinate with you throughout the project lifecycle.",
+    "comTitle": "To Communicate with You:",
+    "communicateWithYou": " We will use your contact information to correspond with you regarding your inquiries, ongoing projects, or potential services. This includes responding to messages you send us, sending project updates or important notices, and answering your questions. Communications may occur via email, telephone, or other channels you provide.",
+    "impTitle": "To Improve Our Website and User Experience:",
+    "improveWebsite": " We use usage data (such as which pages are visited and how long users stay) to understand how our website is used and to improve its performance and content. These insights help us enhance the site’s layout, fix technical issues, and tailor our services to better meet user needs.",
+    "legaTitle": "To Comply with Legal Obligations:",
+    "legalObligations": " We may process your data as required to fulfill our legal and regulatory obligations. For example, we might retain certain transaction records for tax and accounting purposes, or use information as necessary to comply with laws, regulations, court orders, or lawful requests from authorities. We also may use data to enforce our agreements or to protect our rights and the rights of others (for instance, detecting and preventing fraud or other illegal activities).",
+    "marketTitle": "Marketing Communications (With Consent):",
+    "marketingCommunications": " We will not send you marketing emails or newsletters unless you have opted-in to receive them. If you subscribe to our mailing list or otherwise give explicit consent, we may use your contact information to send you news about our services, upcoming projects, or industry insights. You can withdraw your consent and opt out of marketing communications at any time, and we will honor your choice promptly.",
+    "legalBasesTitle": "Legal Bases for Processing (GDPR)",
+    "consentTitle": "Consent:",
+    "consent": "We will process your personal data if you have given us clear consent for a specific purpose. For example, if you sign up for our newsletter, we rely on your consent to use your email for that purpose. You have the right to withdraw consent at any time.",
+    "contractTitle": "Contractual Necessity:",
+    "contractualNecessity": "We process data when it is necessary to enter into or perform a contract with you. For instance, if you hire us for a project, we’ll process your personal information to carry out our services and communicate with you as needed for the contract.",
+    "legalTitle": "Legal Obligation:",
+    "legalObligationBasis": " We process personal data to comply with a legal obligation to which we are subject. For example, retaining invoices with client information to fulfill accounting and tax requirements.",
+    "legitTitle": "Legitimate Interests:",
+    "legitimateInterests": " We may process your data for purposes that are in our legitimate business interests, provided such processing does not override your rights and freedoms. For example, using your email to send you updates about similar services you requested could be considered our legitimate interest in developing our business, but we will always give you the option to opt out. We carefully consider and balance any potential impact on you when relying on legitimate interests.",
+    "sharingTitle": "Sharing Your Data",
+    "sharingData": "We do not sell, rent, or trade your personal data to unrelated third parties. However, we may share your data with certain parties in the following scenarios, with appropriate safeguards:",
+    "thirdTitle": "Third-Party Service Providers:",
+    "thirdPartyProviders": " We may share personal data with trusted third-party companies that perform services on our behalf, such as website hosting, data analytics, email delivery, or other support for our operations. These service providers will only have access to the information necessary to perform their specific tasks, and they are contractually obligated to protect your data and use it solely for the purposes we specify.",
+    "legalDisTitle": "Legal and Regulatory Disclosures:",
+    "legalDisclosures": " We may disclose your information if required to do so by law or in response to valid requests by public authorities (e.g., a subpoena or court order). We may also disclose data if we believe in good faith that such action is necessary to (i) comply with a legal obligation, (ii) protect and defend our rights or property, (iii) prevent or investigate possible wrongdoing (such as fraud), or (iv) protect the personal safety of users or the public.",
+    "businessTitle": "Business Partners and Subcontractors:",
+    "businessPartners": " In some cases, we may collaborate with partner firms or subcontractors to deliver the services you requested. We will share only the necessary data (for example, project specifications or contact information) to get the job done. This will only be done after obtaining your consent (if required) or based on a confidentiality agreement that ensures your data is only used for the purposes of completing your project.",
+    "businessTransTitle": "Business Transfers:",
+    "businessTransfers": " If we undergo a merger, acquisition, or sale of a portion of our business in the future, customer data may be transferred as part of the assets to the new entity, in accordance with applicable law. We will ensure that your data is protected and will notify you before it becomes subject to a different privacy policy.",
+    "dataRetentionTitle": "Data Retention",
+    "dataRetention": "We retain your personal data only for as long as necessary to fulfill the purposes outlined in this Privacy Policy, unless a longer retention period is required by law. The retention period varies depending on the type of data and the nature of our relationship with you. For instance, we will keep contact information of potential clients for a reasonable period to follow up on inquiries, while contract and invoice data will be retained for longer periods to comply with legal obligations (e.g., financial record-keeping requirements). When the purpose for which we collected your data has ended, or upon your explicit request, we will securely delete or anonymize it, unless we are legally required to retain it (e.g., to keep a record of business transactions). We also ensure that data is not kept longer than necessary, and we periodically review our stored data to delete what is no longer needed.",
+    "yourRightsTitle": "Your Rights (GDPR)",
+    "rights": "If you are located in the EU or EEA, you have certain rights regarding your personal data under the GDPR. We are committed to granting all our users a high degree of control over their data, regardless of their location. Your rights include:",
+    "rightTitle": "Right to Access:",
+    "rightToAccess": " You have the right to request access to the personal data we hold about you and to obtain a copy of it. We will also provide you with information about how we process your data.",
+    "rightTo": "Right to Rectification:",
+    "rightToRectification": " You have the right to request the correction of any inaccurate or incomplete personal data we hold about you. We will correct inaccurate information without undue delay.",
+    "rightToEras": "Right to Erasure (Right to be Forgotten):",
+    "rightToErasure": " You have the right to request the deletion of your personal data in certain circumstances (e.g., if the data is no longer necessary for the purposes for which it was collected). Please note that we may continue to retain certain data if we have a legal basis to do so (such as a legal obligation to keep records).",
+    "rightToRes": "Right to Restrict Processing:",
+    "rightToRestrictProcessing": " You have the right to request the restriction of processing your data in certain situations – for example, if you contest the accuracy of the data or the processing is unlawful – while your request is being reviewed.",
+    "rightToObj": "Right to Object: ",
+    "rightToObject": "You have the right to object to the processing of your personal data at any time if the legal basis for the processing is our 'legitimate interests.' You also have the right to object to the processing of your data for direct marketing purposes at any time.",
+    "rightToPor": "Right to Data Portability: ",
+    "rightToDataPortability": "You have the right to receive the personal data you provided to us in a structured, commonly used, and machine-readable format, and to transmit that data to another controller where technically feasible.",
+    "rightToWith": "Right to Withdraw Consent:",
+    "rightToWithdrawConsent": " When we rely on your consent as the legal basis for processing your data, you have the right to withdraw that consent at any time. This will not affect the lawfulness of processing that occurred based on your consent before its withdrawal. You can exercise any of these rights by contacting us as described in the 'Contact Us' section below. We will respond to your requests within the legally required timeframe (generally, within one month of receiving the request, with a possible extension of two additional months depending on the complexity of the request). Please note that we may ask you to provide additional information to verify your identity before fulfilling your request, to protect your data privacy. Some rights may be limited in certain cases in accordance with the law (for example, we may deny an erasure request if we are legally required to retain certain data).",
+    "datasecTitle": "Data Security:",
+    "datasec": " We implement appropriate technical and organizational measures to protect your personal data from unauthorized access, alteration, disclosure, or destruction. These measures include physical, electronic, and administrative safeguards that are appropriate to the sensitivity of the data, such as using firewalls, encryption systems, secure communication (SSL), and restricting access to authorized employees only.  While we strive to protect your data, data transmission over the internet or electronic storage can never be 100% secure. Therefore, we cannot guarantee absolute data security. It is also your responsibility to protect your login credentials and not share them with any party. In the event of a data breach or suspected unauthorized access to your data, we will take immediate steps to notify the competent authorities and affected individuals as required by law (including reporting within 72 hours where required by the GDPR).",
+    "internationalTrans": "While we strive to protect your data, data transmission over the internet or electronic storage can never be 100% secure. Therefore, we cannot guarantee absolute data security. It is also your responsibility to protect your login credentials and not share them with any party. In the event of a data breach or suspected unauthorized access to your data, we will take immediate steps to notify the competent authorities and affected individuals as required by law (including reporting within 72 hours where required by the GDPR).",
+    "childPrivacy": "The safety of children’s privacy is very important to us. Our site is not targeted at children under 16, and we do not knowingly collect any personal data from any child under 16 without parental consent. If you are under 16, please do not provide any personal information through our site. If we discover that we have unintentionally collected personal information from a child under 16 without that consent, we will take the necessary steps to promptly delete that information from our records. We encourage parents and guardians to monitor their children's internet usage and guide them to appropriate sites and help them understand the importance of privacy.",
+    "changesPrivacy": "Changes to this Privacy Policy: We may update this Privacy Policy from time to time to reflect changes in our practices or legal requirements. We will post any updates on this page and will revise the “last updated” date below. We recommend that you review this policy periodically to stay informed about how we are protecting your information. If we make material changes to how we process your personal data, we will endeavor to notify you by prominent means (such as a notice on the site or an email) where possible."
+  },
+  "cookie": {
+    "title": "Cookie Policy",
+    "intro": "We respect your privacy and are committed to protecting your personal data. This Cookie Policy explains what cookies are, how we use them on our website, and how you can manage your preferences. By continuing to browse or use our website, you agree to the use of cookies as described in this policy.",
+    "whoWeAre": "DESIGNAL ENGINEERING, if you have any questions about this Cookie Policy or the use of cookies on our site, please contact us using the information provided in the 'Contact Us' section below.",
+    "whatAreCookies": "Cookies are small text files that are placed on your device (computer, smartphone, or tablet) when you visit a website. Cookies help improve your browsing experience by remembering your preferences, enabling certain functionalities, and providing insights to us about how our website is used. Cookies typically do not identify you as an individual but rather the device you are using, though some cookies may be linked to personal data you provide.",
+    "typesOfCookiesTitle": "Types of Cookies We Use",
+    "essentialCookies": "Essential Cookies: These cookies are necessary for the website to function properly. They enable core features such as security, network management, and accessibility. Without these cookies, certain services or features (like navigating between pages or submitting forms) may not be available or may not work correctly.",
+    "performanceAnalyticsCookies": "Performance and Analytics Cookies: These cookies collect information about how visitors use our website, for instance which pages are visited most often and if any error messages are encountered. The data is aggregated and anonymous, and it helps us improve the website’s performance and your experience. For example, we use analytics tools (such as Google Analytics) to gather metrics like page visit counts, dwell time, and traffic sources. This information assists us in identifying areas for improvement and ensuring the site is functioning optimally.",
+    "functionalCookies": "Functional Cookies: These cookies allow the site to remember the choices you make (such as your preferred language or region) and provide enhanced, more personalized features. They may also remember changes you’ve made to text size, fonts, and other customizable elements of web pages. The purpose is to make your experience on our site more convenient. If you disable functional cookies, some parts of the site (like remembering login details or form inputs) may not work as intended.",
+    "advertisingTargetingCookies": "Advertising and Targeting Cookies: Note: Our site currently does not serve targeted third-party advertisements, but we include this category for completeness. Advertising cookies would be used to deliver content that is more relevant to you and your interests, and to measure the effectiveness of advertising campaigns. They may track your browsing behavior across our site and others to understand your interests. If in use, these cookies are typically placed by advertising networks with our permission. (We would only use such cookies in compliance with applicable laws and obtain your consent where required.)",
+    "howWeUseCookies": "How We Use Cookies: We use cookies for several purposes, including ensuring proper functioning of the site, analyzing site performance, enhancing functionalities, and managing marketing efforts.",
+    "manageCookies": "How to Manage Your Cookie Preferences: You have several options for controlling and managing cookies: Browser Settings: Most web browsers allow you to control cookies through their settings preferences. You can set your browser to block or delete cookies, or to alert you when cookies are being sent to your device. However, please note that if you disable cookies entirely, our website (and many other websites) may not function properly. Many browsers provide informational pages on how to manage cookies (for example, in Chrome, Firefox, Safari, etc.) which offer guidance on how to control cookies in various browsers. Cookie Consent Banner: When you first visited our site, you may have seen a cookie consent notice. If applicable, you can use that tool to accept all cookies, reject non-essential cookies, or customize your cookie settings. If you later decide to change your preferences, you can do so by revisiting the banner (if available) or by clearing cookies in your browser, which will typically prompt the consent banner to reappear upon your next visit. Keep in mind that cookie preferences are typically stored per browser and device. If you clear your cookies or switch browsers or devices, you may need to set your preferences again.",
+    "dataProtection": "Data Protection & Privacy: The use of cookies, in some cases, involves processing personal data, such as IP addresses or other online identifiers. For detailed information on how we protect personal data, and to understand your rights regarding your personal data, please refer to our Privacy Policy. We handle any personal data obtained through cookies in accordance with applicable data protection laws (like the GDPR where applicable) and ensure it is treated securely and confidentially.",
+    "changesToPolicy": "Changes to This Cookie Policy: We may update this Cookie Policy from time to time to reflect changes in technology, legislation, or our usage of cookies. Any updates will be posted on this page with an updated 'Last Updated' date. We encourage you to periodically review this policy to stay informed about how we use cookies. By continuing to use our website after any changes to this policy are posted, you acknowledge the updated policy."
+  },
+  "contact": {
+    "title": "Contact Us",
+    "email": "Email: contactus@designal.cc",
+    "note": "We will be happy to assist you and answer any questions you may have."
   }
 }

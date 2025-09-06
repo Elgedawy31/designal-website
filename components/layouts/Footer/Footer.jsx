@@ -92,10 +92,10 @@ function Footer() {
           <ul>
             <li><Link href={`/${locale}/#about`}> - {t("quickLinks.about")} </Link></li>
             {/* <li>- {t("quickLinks.news")}</li> */}
-            <li><Link href={`/${locale}`}> - {t("quickLinks.testimonials")}</Link></li>
             <li><Link href={`/${locale}/contact`}> - {t("quickLinks.quote")}</Link></li>
             <li><Link href={`/${locale}/contact/#faq`}> - {t("quickLinks.faq")}</Link></li>
-            <li>- {t("quickLinks.terms")}</li>
+            <li><Link href={`/${locale}/terms`}>- {t("quickLinks.terms")}</Link></li>
+            <li><Link href={`/${locale}/privacy`}> - {t("quickLinks.privacy")}</Link></li>
           </ul>
         </div>
 

@@ -57,7 +57,7 @@ export default function Services() {
       title: t("service6"),
       description: t("description6"),
       header: t("service6__title"),
-      list: [t("s6_1"), t("s6_2"), t("s6_3"), t("s6_4"), t("s6_5"), t("s6_6")],
+      list: [t("s6_1"), t("s6_2"), t("s6_3"), t("s6_4"),  t("s6_6")],
     },
     {
       slug: "consulting",
