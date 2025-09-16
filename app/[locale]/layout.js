@@ -2,11 +2,11 @@ import "@/styles/main.scss";
 import "animate.css";
 import localFont from "next/font/local";
 import Header from "@/components/layouts/Header/Header";
-import Footer from "@/components/layouts/Footer/Footer";
 import { NextIntlClientProvider } from "next-intl";
 import ScrollToTop from "@/components/Scroller/Scroller";
 import FloatingContact from "@/components/FloatingContact/FloatingContact";
 import AOSProvider from "@/components/Animation/AOSProvider";
+import Footer from "@/components/layouts/Footer/Footer";
 
 // ----------- Fonts ------------  //
 const nexa = localFont({
