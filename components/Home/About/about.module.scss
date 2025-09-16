@@ -49,7 +49,7 @@
   .text-side {
     .subtitle {
       color: $primary;
-      // font-weight: 700;
+      font-weight: 700;
       font-size: 0.95rem;
       letter-spacing: 1.5px;
       margin-bottom: 12px;
@@ -57,7 +57,7 @@
     }
 
     .title {
-      // font-weight: 900;
+      font-weight: 900;
       font-size: 2.75rem;
       margin-bottom: 20px;
       line-height: 1.2;
@@ -68,7 +68,6 @@
         -webkit-background-clip: text;
         -webkit-text-fill-color: transparent;
       }
-  
     }
 
     .description {
@@ -247,5 +246,9 @@
     to {
       transform: rotate(360deg) translateX(120px) rotate(-360deg);
     }
+  }
+
+  .desinalBold {
+    font-weight: 900 !important;
   }
 }

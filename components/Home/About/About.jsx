@@ -77,13 +77,13 @@ function About() {
                   <SectionsHead
                     subtitle={t.rich("subTitle", {
                       bold: (chunks) => (
-                        <span className={styles.bold}>{chunks}</span>
+                        <span className={styles.desinalBold}>{chunks}</span>
                       ),
                     })}
                     // title={t("title")}
                     title={t.rich("title", {
                       bold: (chunks) => (
-                        <span className={styles.bold}>{chunks}</span>
+                        <span className={styles.desinalBold}>{chunks}</span>
                       ),
                     })}
                     description={
