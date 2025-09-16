@@ -26,7 +26,6 @@
       height: 100%;
       position: relative;
 
-
       .imageLayer {
         position: absolute;
         inset: 0;
@@ -57,7 +56,6 @@
           transform: scale(1.2) translateX(10);
         }
       }
-
     }
   }
 
@@ -157,7 +155,6 @@
     height: 100vh;
     z-index: 2;
 
-
     .textLayer {
       position: relative;
       top: 30%;
@@ -168,9 +165,13 @@
 
       h1 {
         font-size: 4rem;
-        font-weight: 700;
+        // font-weight: 700;
         margin-bottom: 2rem;
         line-height: 1.2;
+      }
+
+      span {
+        font-weight: 900 !important;
       }
 
       p {
