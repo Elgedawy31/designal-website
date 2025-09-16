@@ -12,7 +12,6 @@ import logo from "@/public/images/logo.webp";
 import { useTranslations } from "next-intl";
 import Link from "next/link";
 import { useLocale } from "next-intl";
-import { Suspense } from "react";
 
 function Footer() {
   const locale = useLocale();
@@ -24,7 +23,6 @@ function Footer() {
   }
 
   return (
-    <Suspense fallback={<div>..</div>}>
       <footer className={styles.footer}>
         <div className={styles.container}>
           {/* Column 1 */}
@@ -195,7 +193,6 @@ function Footer() {
           ©{new Date().getFullYear()} <b>DESIGNAL</b> ENGINEERING {t("copy")}
         </div>
       </footer>
-    </Suspense>
   );
 }
 

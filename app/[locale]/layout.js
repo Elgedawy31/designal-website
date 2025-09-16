@@ -113,7 +113,8 @@ export default async function RootLayout({ children, params }) {
   const { locale } = params;
   let messages;
   try {
-    messages = (await import(`@/messages/${locale}.json`)).default;
+    // messages = (await import(`@/messages/${locale}.json`)).default;
+    messages = (await import(`@/app/messages/${locale}.json`)).default;
   } catch (error) {
     console.error(`Failed to load messages for locale: ${locale}`, error);
   }
