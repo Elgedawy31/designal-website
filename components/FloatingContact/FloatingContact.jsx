@@ -24,8 +24,8 @@ export default function FloatingContact() {
     {
       label: "Whatsapp",
       icon: <MessageCircle size={20} />,
-      link: "https://wa.me/201501060885",
-      action: () => window.open("https://wa.me/201501060885", "_blank"),
+      link: "https://wa.me/201558651040",
+      action: () => window.open("https://wa.me/201558651040", "_blank"),
     },
     {
       label: t("contact_us"),

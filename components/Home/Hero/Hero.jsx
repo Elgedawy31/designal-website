@@ -6,8 +6,7 @@ import FadeIn from "@/components/Animation/FadeIn";
 import SlideInLeft from "@/components/Animation/SlideIn";
 import { useTranslations } from "next-intl";
 import Link from "next/link";
-import { useLocale } from 'next-intl';
-
+import { useLocale } from "next-intl";
 
 export default function Hero() {
   const locale = useLocale();
@@ -22,35 +21,42 @@ export default function Hero() {
       <div className={styles.section__content}>
         <Container screen>
           <div className={styles.textLayer}>
-              <h1 id="hero-heading" data-aos="fade-left" data-aos-duration="1000">
-                {t("company")}
-                {/* // <span className={styles.outline}>Construction</span> 
+            <h1 id="hero-heading" data-aos="fade-left" data-aos-duration="1000">
+              {t.rich("company", {
+                bold: (chunks) => <span className={styles.bold}>{chunks}</span>,
+              })}
+              {/* // <span className={styles.outline}>Construction</span> 
                 Partner */}
-              </h1>
-              <p data-aos="fade-left" data-aos-duration="1000">
-                {t("description")}
-              </p>
+            </h1>
+            <p data-aos="fade-left" data-aos-duration="1000">
+              {t("description")}
+            </p>
 
-              <div className={styles.ctaButtons} data-aos="fade-left" data-aos-duration="1500">
-                <Link href={`${locale}/#about`}
-                  className={styles.primaryBtn}
-                  aria-label="Work with us"
-                >
-                  {t("workBtn")}
-                </Link>
+            <div
+              className={styles.ctaButtons}
+              data-aos="fade-left"
+              data-aos-duration="1500"
+            >
+              <Link
+                href={`${locale}/#about`}
+                className={styles.primaryBtn}
+                aria-label="Work with us"
+              >
+                {t("workBtn")}
+              </Link>
 
-                {/* <button
+              {/* <button
                   className={styles.playBtn}
                   aria-label="Play company introduction video"
                 >
                   <Play aria-hidden="true" />
                 </button> */}
-              </div>
+            </div>
           </div>
         </Container>
       </div>
 
       <HeroSwiper aria-label="Hero image carousel" />
     </section>
-  )
+  );
 }

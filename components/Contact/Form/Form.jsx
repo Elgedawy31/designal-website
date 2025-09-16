@@ -54,11 +54,11 @@ function Form() {
               <div>
                 <strong>{t("social")}</strong>
                 <div className={styles.socials}>
-                  <a href="https://wa.me/201501060885" target="_blank" rel="noopener noreferrer"><FaWhatsapp size={20} /></a>
-                  <a href="https://www.instagram.com/domapphub/" target="_blank" rel="noopener noreferrer"><FaInstagram size={20} /></a>
-                  <a href="https://x.com/DomAppHub" target="_blank" rel="noopener noreferrer"><FaXTwitter size={20} /></a>
-                  <a href="https://www.linkedin.com/company/domapphub/" target="_blank" rel="noopener noreferrer"><FaLinkedinIn size={20} /></a>
-                  <a href="https://www.facebook.com/profile.php?id=61562183760906" target="_blank" rel="noopener noreferrer"><FaFacebookF size={20} /></a>
+                  <a href="https://wa.me/201558651040" target="_blank" rel="noopener noreferrer"><FaWhatsapp size={20} /></a>
+                  {/* <a href="https://www.instagram.com/domapphub/" target="_blank" rel="noopener noreferrer"><FaInstagram size={20} /></a> */}
+                  {/* <a href="https://x.com/DomAppHub" target="_blank" rel="noopener noreferrer"><FaXTwitter size={20} /></a> */}
+                  <a href="https://www.linkedin.com/company/designal-engineering" target="_blank" rel="noopener noreferrer"><FaLinkedinIn size={20} /></a>
+                  <a href="https://www.facebook.com/p/Designal-Engineering-61567060932336" target="_blank" rel="noopener noreferrer"><FaFacebookF size={20} /></a>
                   <a href="https://www.youtube.com/@DomAppHub" target="_blank" rel="noopener noreferrer"><FaYoutube size={20} /></a>
                 </div>
               </div>

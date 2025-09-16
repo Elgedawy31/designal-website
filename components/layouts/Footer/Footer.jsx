@@ -1,13 +1,17 @@
-"use client"
-import styles from "./footer.module.scss"
-import { FaWhatsapp, FaInstagram, FaXTwitter, FaLinkedinIn, FaFacebookF, FaYoutube } from "react-icons/fa6"
-import { MapPin, Phone, Mail, Clock } from "lucide-react"
+"use client";
+import styles from "./footer.module.scss";
+import {
+  FaWhatsapp,
+  FaLinkedinIn,
+  FaFacebookF,
+  FaYoutube,
+} from "react-icons/fa6";
+import { MapPin, Phone, Mail, Clock } from "lucide-react";
 import Image from "next/image";
-import logo from "@/public/images/logo.webp"
+import logo from "@/public/images/logo.webp";
 import { useTranslations } from "next-intl";
 import Link from "next/link";
-import { useLocale } from 'next-intl';
-
+import { useLocale } from "next-intl";
 
 function Footer() {
   const locale = useLocale();
@@ -15,7 +19,7 @@ function Footer() {
   const ts = useTranslations("Services");
 
   function openScial(link) {
-    window.open(link, '_blank');
+    window.open(link, "_blank");
   }
 
   return (
@@ -29,12 +33,32 @@ function Footer() {
           <p>{t("description")}</p>
           {/* <a href="#" className={styles.readMore}>{t("readMore")}</a> */}
           <div className={styles.socials}>
-            <FaWhatsapp onClick={() => openScial("https://wa.me/201501060885")} size={20} />
+            <FaWhatsapp
+              onClick={() => openScial("https://wa.me/201558651040")}
+              size={20}
+            />
             {/* <FaInstagram onClick={() => openScial("https://www.instagram.com/domapphub/")} size={20} /> */}
             {/* <FaXTwitter onClick={() => openScial("https://x.com/DomAppHub")} size={20} /> */}
-            <FaLinkedinIn onClick={() => openScial("https://www.linkedin.com/company/domapphub/")} size={20} />
-            <FaFacebookF onClick={() => openScial("https://www.facebook.com/profile.php?id=61562183760906")} size={20} />
-            <FaYoutube onClick={() => openScial("https://www.youtube.com/@DomAppHub")} size={20} />
+            <FaLinkedinIn
+              onClick={() =>
+                openScial(
+                  "https://www.linkedin.com/company/designal-engineering"
+                )
+              }
+              size={20}
+            />
+            <FaFacebookF
+              onClick={() =>
+                openScial(
+                  "https://www.facebook.com/p/Designal-Engineering-61567060932336"
+                )
+              }
+              size={20}
+            />
+            <FaYoutube
+              onClick={() => openScial("https://www.youtube.com/@DomAppHub")}
+              size={20}
+            />
           </div>
         </div>
 
@@ -90,35 +114,81 @@ function Footer() {
         <div className={styles.col}>
           <h3>{t("quickLinksTitle")}</h3>
           <ul>
-            <li><Link href={`/${locale}/#about`}> - {t("quickLinks.about")} </Link></li>
+            <li>
+              <Link href={`/${locale}/#about`}>
+                {" "}
+                - {t("quickLinks.about")}{" "}
+              </Link>
+            </li>
             {/* <li>- {t("quickLinks.news")}</li> */}
-            <li><Link href={`/${locale}/contact`}> - {t("quickLinks.quote")}</Link></li>
-            <li><Link href={`/${locale}/contact/#faq`}> - {t("quickLinks.faq")}</Link></li>
-            <li><Link href={`/${locale}/terms`}>- {t("quickLinks.terms")}</Link></li>
-            <li><Link href={`/${locale}/privacy`}> - {t("quickLinks.privacy")}</Link></li>
+            <li>
+              <Link href={`/${locale}/contact`}>
+                {" "}
+                - {t("quickLinks.quote")}
+              </Link>
+            </li>
+            <li>
+              <Link href={`/${locale}/contact/#faq`}>
+                {" "}
+                - {t("quickLinks.faq")}
+              </Link>
+            </li>
+            <li>
+              <Link href={`/${locale}/terms`}>- {t("quickLinks.terms")}</Link>
+            </li>
+            <li>
+              <Link href={`/${locale}/privacy`}>
+                {" "}
+                - {t("quickLinks.privacy")}
+              </Link>
+            </li>
           </ul>
         </div>
 
         {/* Column 4 */}
         <div className={styles.col}>
+          <h3>{t("communityTitle")}</h3>
+          <ul>
+            <li>
+              <Link href={`/${locale}/#about`}> - {t("community.blog")} </Link>
+            </li>
+          </ul>
+        </div>
+
+        {/* Column 5 */}
+        <div className={styles.col}>
           <h3>{t("contactTitle")}</h3>
           <ul className={styles.contactInfo}>
-            <li><MapPin size={18} /> <ul><li>{t("contact.address1")}</li><li>{t("contact.address2")}</li></ul></li>
-            <li><Phone size={18} /> <span dir="ltr">{t("contact.phone")}</span></li>
+            <li>
+              <MapPin size={18} />{" "}
+              <ul>
+                <li>{t("contact.address1")}</li>
+                <li>{t("contact.address2")}</li>
+              </ul>
+            </li>
+            <li>
+              <li>
+                <FaWhatsapp size={20} />
+                <span dir="ltr">{t("contact.phone")}</span>
+              </li>
+              {/* <Phone size={18} /> <span dir="ltr">{t("contact.phone")}</span> */}
+            </li>
             <li>
               <Mail size={18} />
               <a href={`mailto:${t("contact.email")}`}>{t("contact.email")}</a>
             </li>
-            <li><Clock size={18} /> {t("contact.hours")}</li>
+            <li>
+              <Clock size={18} /> {t("contact.hours")}
+            </li>
           </ul>
         </div>
       </div>
 
       <div className={styles.copy}>
-        <p>©{new Date().getFullYear()} DESIGNAL ENGINEERING {t("copy")}</p>
+        ©{new Date().getFullYear()} <b>DESIGNAL</b> ENGINEERING {t("copy")}
       </div>
     </footer>
-  )
+  );
 }
 
-export default Footer
+export default Footer;
