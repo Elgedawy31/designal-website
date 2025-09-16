@@ -156,32 +156,7 @@ function Footer() {
         </div>
 
         {/* Column 5 */}
-        <div className={styles.col}>
-          <h3>{t("contactTitle")}</h3>
-          <ul className={styles.contactInfo}>
-            <li>
-              <MapPin size={18} />{" "}
-              <ul>
-                <li>{t("contact.address1")}</li>
-                <li>{t("contact.address2")}</li>
-              </ul>
-            </li>
-            <li>
-              <li>
-                <FaWhatsapp size={20} />
-                <span dir="ltr">{t("contact.phone")}</span>
-              </li>
-              {/* <Phone size={18} /> <span dir="ltr">{t("contact.phone")}</span> */}
-            </li>
-            <li>
-              <Mail size={18} />
-              <a href={`mailto:${t("contact.email")}`}>{t("contact.email")}</a>
-            </li>
-            <li>
-              <Clock size={18} /> {t("contact.hours")}
-            </li>
-          </ul>
-        </div>
+       
       </div>
 
       <div className={styles.copy}>
