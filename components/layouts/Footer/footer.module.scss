@@ -5,12 +5,21 @@
   border-top-right-radius: 40px;
   border-top-left-radius: 40px;
 
+  // .container {
+  //   max-width: 1200px;
+  //   margin: auto;
+  //   display: grid;
+  //   grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  //   gap: 2.5rem;
+  //   // background-image: url(../../../public/images/backdrop.webp);
+  // }
+
   .container {
     max-width: 1200px;
     margin: auto;
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    display: flex;
     gap: 2.5rem;
+    // justify-content: space-between;
     // background-image: url(../../../public/images/backdrop.webp);
   }
 
