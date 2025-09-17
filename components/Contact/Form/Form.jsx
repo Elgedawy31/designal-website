@@ -38,6 +38,7 @@ function Form() {
               <div>
                 <strong>{t("office")}</strong>
                 <p>{t("address1")}</p>
+                <br/>
                 <p>{t("address2")}</p>
               </div>
             </div>

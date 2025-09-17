@@ -5,7 +5,7 @@
   "Hero": {
 "company": "<bold>DESIGNAL</bold> ENGINEERING",
     "title": "DESIGNAL ENGINEERING <span>Construction</span> Partner",
-    "description": "From Concept to Construction, With You Every Step",
+    "description": "From Concept to Construction, With You Every Step.",
     "workBtn": "Work With Us",
     "playBtn": "Play company introduction video"
   },
@@ -17,11 +17,11 @@
   },
   "About": {
     "title": "We turn engineering challenges into practical, buildable solutions.",
-    "subTitle": "About <bold>DESIGNAL</bold> ENGINEERING",
+    "subTitle": "About <bold>DESIGNAL</bold> ENGINEERING.",
     "description1": "We craft innovative, code-compliant, and cost-efficient engineering designs that bring reinforced concrete and steel structures to life—anywhere in the world.",
     "description2": "Whether your project is residential, commercial, or industrial—we provide full architectural, structural, electrical, and mechanical designs that align with your vision, budget, and timeline.",
     "mission": "Our Mission",
-    "mission_description": "At Designal Engineering, we provide integrated concrete and steel structure designs, supported by detailed reviews and risk assessments to ensure safety, compliance, and long-term project success.",
+    "mission_description": "At <bold>DESIGNAL</bold> Engineering, we provide integrated concrete and steel structure designs, supported by detailed reviews and risk assessments to ensure safety, compliance, and long-term project success.",
     "vision": "Our Vision",
     "vision_description": "To Become the global benchmark for smart and sustainable structural design in reinforced concrete and steel structures.",
     "team": "Our Team",
@@ -40,7 +40,7 @@
     "service9": "Risk Assessment",
     "service10": "Quality Control",
     
-    "slogan": "From concept to reality, we engineer every detail, crafting solutions that stand the test of time",
+    "slogan": "From concept to reality, we engineer every detail, crafting solutions that stand the test of time.",
     "description1": "Complete façade and interior design with full architectural drawings tailored to client needs and code compliance.",
     "description2": "Reinforced concrete and steel  design (foundations, slabs, beams, etc.) with structural calculations per SBC Codes or ACI&AISC360.",
     "description3": "Design of lighting, power, wiring, and panels with safety code compliance.",
@@ -50,11 +50,11 @@
     "description7": "Integrated Building Information Modeling (BIM) for accurate coordination, reduced clashes, and streamlined execution:",
     "service1__title": "From façade design to interior planning, we create aesthetic, functional, and code-compliant spaces.",
     "service2__title": "We design safe, durable, and cost-efficient reinforced concrete and steel structures.",
-    "service3__title": "For accurate coordination, reduced clashes, and streamlined execution",
-    "service4__title": "Reliable and safe power distribution designed for efficiency and performance",
-    "service5__title": "We provide sustainable mechanical design solutions for comfortable and efficient building environments",
-    "service6__title": "Execution-ready drawings tailored for contractors and site teams",
-    "service7__title": "Professional site supervision to ensure smooth project execution",
+    "service3__title": "For accurate coordination, reduced clashes, and streamlined execution.",
+    "service4__title": "Reliable and safe power distribution designed for efficiency and performance.",
+    "service5__title": "We provide sustainable mechanical design solutions for comfortable and efficient building environments.",
+    "service6__title": "Execution-ready drawings tailored for contractors and site teams.",
+    "service7__title": "Professional site supervision to ensure smooth project execution.",
     "service8__title": "We provide advanced parametric design solutions using Grasshopper, enabling flexible modelling, rapid design iterations.",
     "service9__title": "Identify potential structural and construction risks, ensure safety compliance, and support better project decisions and delivery.",
     "service10__title": "We maintain strict quality standards to ensure all products and services remain reliable and consistent.",
@@ -122,7 +122,7 @@
     "s10_5": "Evaluating systems and structures for reliability and recommending continuous enhancements."
   },
   "Stats": {
-    "title": "Shaping tomorrow’s building and civil construction",
+    "title": "Shaping tomorrow’s building and civil construction.",
     "projects": "Project Completed",
     "workers": "Team Members",
     "award": "Clients",
@@ -210,15 +210,15 @@
     },
     "contactTitle": "Get In Touch",
     "contact": {
-      "address1": "Samir Abd El-Raouf, Al Manteqah Al Thamenah, Nasr City, Cairo, Egypt",
-      "address2": "2nd Floor, Al-Mottaheda Tower, Kafr El-Sheikh, Egypt",
+      "address1": "Samir Abd El-Raouf, Al Manteqah Al Thamenah, Nasr City, Cairo, Egypt.",
+      "address2": "2nd Floor, Al-Mottaheda Tower, Kafr El-Sheikh, Egypt.",
       "phone": "+20 15 5865 1040",
       "email": "contactus@designal.cc",
       "hours": "Sat – Thu : 9am to 5pm",
       "working__hours": "Working hours",
       "contact_us": "Contact Us"
     },
-    "copy": "All Rights Reserved. "
+    "copy": "All Rights Reserved."
   },
   "Terms": {
     "title": "Terms & Conditions",
