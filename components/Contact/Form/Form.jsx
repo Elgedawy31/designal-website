@@ -37,7 +37,8 @@ function Form() {
               <div className={styles.icon}><MapPin size={22} /></div>
               <div>
                 <strong>{t("office")}</strong>
-                <p>{t("address")}</p>
+                <p>{t("address1")}</p>
+                <p>{t("address2")}</p>
               </div>
             </div>
 
@@ -82,6 +83,9 @@ function Form() {
             <option>{ts("service5")}</option>
             <option>{ts("service6")}</option>
             <option>{ts("service7")}</option>
+            <option>{ts("service8")}</option>
+            <option>{ts("service9")}</option>
+            <option>{ts("service10")}</option>
           </select>
           <input type="text" placeholder={tf("company")} />
           <input type="text" placeholder={tf("subject")} />

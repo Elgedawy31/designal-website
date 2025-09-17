@@ -107,6 +107,24 @@ function Footer() {
                 - {ts("service7")}
               </Link>
             </li>
+
+            <li>
+              <Link href={`/${locale}?active=consulting#services`}>
+                - {ts("service8")}
+              </Link>
+            </li>
+
+              <li>
+              <Link href={`/${locale}?active=consulting#services`}>
+                - {ts("service9")}
+              </Link>
+            </li>
+
+              <li>
+              <Link href={`/${locale}?active=consulting#services`}>
+                - {ts("service10")}
+              </Link>
+            </li>
           </ul>
         </div>
 

@@ -38,15 +38,7 @@ export default function Services() {
       title: t("service2"),
       description: t("description2"),
       header: t("service2__title"),
-      list: [
-        t("s2_1"),
-        t("s2_2"),
-        t("s2_3"),
-        t("s2_4"),
-        t("s2_5"),
-        t("s2_6"),
-        locale === "en" && t("s2_7"),
-      ].filter(Boolean), 
+      list: [t("s2_1"), t("s2_2"), t("s2_3"), t("s2_4"), t("s2_5"), t("s2_6")],
     },
     {
       slug: "cabling",
