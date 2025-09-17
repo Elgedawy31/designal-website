@@ -25,7 +25,9 @@
     "vision": "Our Vision",
     "vision_description": "To Become the global benchmark for smart and sustainable structural design in reinforced concrete and steel structures.",
     "team": "Our Team",
-    "team_description": "We take pride in our integrated team combines architecture, structural, mechanical, and electrical expertise, delivering innovative designs with thorough reviews to ensure safety, reliability, and seamless execution."
+    "team_description": "We take pride in our integrated team combines architecture, structural, mechanical, and electrical expertise, delivering innovative designs with thorough reviews to ensure safety, reliability, and seamless execution.",
+    "services": "Explore Our Service"
+
   },
   "Services": {
     "title": "Services",
