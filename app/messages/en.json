@@ -20,6 +20,7 @@
     "subTitle": "About <bold>DESIGNAL</bold> ENGINEERING.",
     "description1": "We craft innovative, code-compliant, and cost-efficient engineering designs that bring reinforced concrete and steel structures to life—anywhere in the world.",
     "description2": "Whether your project is residential, commercial, or industrial—we provide full architectural, structural, electrical, and mechanical designs that align with your vision, budget, and timeline.",
+    "description3":"We deliver end-to-end risk assessments, identifying potential structural challenges and ensuring safety with full compliance to international standards.",
     "mission": "Our Mission",
     "mission_description": "At <bold>DESIGNAL</bold> Engineering, we provide integrated concrete and steel structure designs, supported by detailed reviews and risk assessments to ensure safety, compliance, and long-term project success.",
     "vision": "Our Vision",
@@ -172,7 +173,7 @@
     "q2": "Are your designs compliant with the Saudi Building Code?",
     "a2": "Absolutely: all our works comply with the Saudi Building Code and international standards.",
 
-    "q3": "Can you provide shop drawings and fabrication drawings for steel tructures and façades?",
+    "q3": "Can you provide shop drawings and fabrication drawings for steel Structures and façades?",
     "a3": "Yes, we deliver precise shop drawings and fabrication drawings tailored for Steel structures and façade systems such as Cladding, Curtain wall and Structure Glazing, etc.",
 
     "q4": "Do you offer BIM services, and up to which LOD?",
@@ -213,7 +214,7 @@
     "contactTitle": "Get In Touch",
     "contact": {
       "address1": "Samir Abd El-Raouf, Al Manteqah Al Thamenah, Nasr City, Cairo, Egypt.",
-      "address2": "2nd Floor, Al-Mottaheda Tower, Kafr El-Sheikh, Egypt.",
+      "address2": "2nd Floor, Al-Mottaheda Tower, KFS, Egypt.",
       "phone": "+20 15 5865 1040",
       "email": "contactus@designal.cc",
       "hours": "Sat – Thu : 9am to 5pm",

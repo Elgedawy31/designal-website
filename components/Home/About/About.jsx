@@ -38,7 +38,9 @@ function About() {
       checklist: [
         <span>
           {t.rich("mission_description", {
-            bold: (chunks) => <span className={styles.desinalBold}>{chunks}</span>,
+            bold: (chunks) => (
+              <span className={styles.desinalBold}>{chunks}</span>
+            ),
           })}
         </span>,
       ],
@@ -109,12 +111,10 @@ function About() {
                           <CheckCircle size={20} className="shrink-0 mt-2" />
                           {t("description2")}
                         </p>
-                        {locale === "ar" && (
-                          <p className="mb-2 flex gap-2">
-                            <CheckCircle size={20} className="shrink-0 mt-2" />
-                            {t("description3")}
-                          </p>
-                        )}
+                        <p className="mb-2 flex gap-2">
+                          <CheckCircle size={20} className="shrink-0 mt-2" />
+                          {t("description3")}
+                        </p>
                       </>
                     }
                   />
