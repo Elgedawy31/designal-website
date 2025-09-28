@@ -78,7 +78,7 @@ function Footer() {
               </Link>
             </li>
 
-            <li>
+            {/* <li>
               <Link href={`/${locale}?active=training#services`}>
                 - {ts("service3")}
               </Link>
@@ -94,7 +94,7 @@ function Footer() {
               <Link href={`/${locale}?active=maintenance#services`}>
                 - {ts("service5")}
               </Link>
-            </li>
+            </li> */}
 
             <li>
               <Link href={`/${locale}?active=planning#services`}>

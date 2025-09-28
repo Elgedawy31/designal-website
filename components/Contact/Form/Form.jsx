@@ -79,9 +79,9 @@ function Form() {
           <select>
             <option>{ts("service1")}</option>
             <option>{ts("service2")}</option>
-            <option>{ts("service3")}</option>
+            {/* <option>{ts("service3")}</option>
             <option>{ts("service4")}</option>
-            <option>{ts("service5")}</option>
+            <option>{ts("service5")}</option> */}
             <option>{ts("service6")}</option>
             <option>{ts("service7")}</option>
             <option>{ts("service8")}</option>
