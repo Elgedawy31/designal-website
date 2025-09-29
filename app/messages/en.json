@@ -45,7 +45,7 @@
     
     "slogan": "From concept to reality, we engineer every detail, crafting solutions that stand the test of time.",
     "description1": "Complete façade and interior design with full architectural drawings tailored to client needs and code compliance.",
-    "description2": "Reinforced concrete and steel  design (foundations, slabs, beams, etc.) with structural calculations per SBC Codes or ACI&AISC360.",
+    "description2": "Reinforced concrete design (foundations, slabs, beams, etc.) with structural calculations per SBC Codes or ACI&AISC360.",
     "description3": "Design of lighting, power, wiring, and panels with safety code compliance.",
     "description4": "HVAC, plumbing, and gas systems designed for efficiency and code compliance.",
     "description5": "Detailed architectural, structural, MEP shop drawings ready for site execution.",
@@ -71,7 +71,7 @@
     "s2_1": "Structural analysis and calculations using trusted engineering softwares.",
     "s2_2": "Design of substructure and superstructure systems.",
     "s2_3": "We deliver safe and cost-efficient structure design with complete analysis, 3D modelling, and stability checks.",
-    "s2_4": "We provide accurate detailed shop drawings, fabrication drawings, Steel detailing, and assembly plans to ensure precise and on-site installation.",
+    "s2_4": "We provide accurate detailed shop drawings, fabrication drawings, and assembly plans to ensure precise and on-site installation.",
     "s2_5": "Optimized structural solutions for each project.",
     "s2_6": "Analyze potential design risks across all project elements and apply effective strategies to minimize them, ensuring safe and sustainable Structures.",
 
@@ -96,7 +96,7 @@
 
     "s6_1": "Architectural shop drawings (finishes, ceilings, furniture layouts, etc).",
     "s6_2": "Reinforcement detailing for concrete works.",
-    "s6_3": "Structural steel fabrication and assembly details.",
+    "s6_3": "Structural fabrication and assembly details.",
     "s6_4": "Power and lighting installation layouts.",
     "s6_5": "cable routing, panel schedules, grounding systems, and low-current networks for accurate and coordinated installation.",
     "s6_6": "Mechanical networks for HVAC, plumbing, and firefighting.",
@@ -173,8 +173,8 @@
     "q2": "Are your designs compliant with the Saudi Building Code?",
     "a2": "Absolutely: all our works comply with the Saudi Building Code and international standards.",
 
-    "q3": "Can you provide shop drawings and fabrication drawings for steel Structures and façades?",
-    "a3": "Yes, we deliver precise shop drawings and fabrication drawings tailored for Steel structures and façade systems such as Cladding, Curtain wall and Structure Glazing, etc.",
+    "q3": "Can you provide shop drawings and fabrication drawings for Structures and façades?",
+    "a3": "Yes, we deliver precise shop drawings and fabrication drawings tailored for structures and façade systems such as Cladding, Curtain wall and Structure Glazing, etc.",
 
     "q4": "Do you offer BIM services, and up to which LOD?",
     "a4": "Yes, we provide full BIM services from LOD100 to LOD500.",
