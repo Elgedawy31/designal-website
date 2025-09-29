@@ -21,6 +21,7 @@ function Footer() {
   function openScial(link) {
     window.open(link, "_blank");
   }
+  const contactSlice = t.raw("contact.slice");
 
   return (
     <footer className={styles.footer}>
@@ -56,7 +57,7 @@ function Footer() {
               size={20}
             />
             <FaYoutube
-              onClick={() => openScial("https://www.youtube.com/@DomAppHub")}
+              // onClick={() => openScial("https://www.youtube.com/@DomAppHub")}
               size={20}
             />
           </div>
@@ -114,13 +115,13 @@ function Footer() {
               </Link>
             </li>
 
-              <li>
+            <li>
               <Link href={`/${locale}?active=Risk-Assessment#services`}>
                 - {ts("service9")}
               </Link>
             </li>
 
-              <li>
+            <li>
               <Link href={`/${locale}?active=Quality-Control#services`}>
                 - {ts("service10")}
               </Link>
@@ -178,11 +179,26 @@ function Footer() {
           <h3>{t("contactTitle")}</h3>
           <ul className={styles.contactInfo}>
             <li>
-              <MapPin size={18} />{" "}
-              <ul>
-                <li>{t("contact.address1")}</li>
-                <li>{t("contact.address2")}</li>
-              </ul>
+              <MapPin size={18} className="mb-3" />
+
+              <div className="space-y-4">
+                {contactSlice.map((item, index) => (
+                  <div key={index}>
+                    <p className="font-semibold text-base">{item.country}</p>
+
+                    <ul className="list-none mt-1 space-y-1">
+                      {item.addresses.map((address, addrIndex) => (
+                        <li
+                          key={addrIndex}
+                          className="text-sm font-light before:content-['-'] before:mr-2"
+                        >
+                          {address}
+                        </li>
+                      ))}
+                    </ul>
+                  </div>
+                ))}
+              </div>
             </li>
 
             <li>

@@ -7,10 +7,10 @@ function Stats() {
   const t = useTranslations("Stats");
 
   const statsData = [
-    { number: 115423, label: t("projects") },
+    { number: "39,823", label: t("projects") },
     { number: 63, label: t("workers") },
-    { number: 13, label: t("award") },
-    { number: 19621, label: t("Risks") },
+    { number: "22,363", label: t("award") },
+    { number: "16726", label: t("Risks") },
   ];
 
   return (
