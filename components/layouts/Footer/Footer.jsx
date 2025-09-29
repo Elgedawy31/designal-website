@@ -179,18 +179,18 @@ function Footer() {
           <h3>{t("contactTitle")}</h3>
           <ul className={styles.contactInfo}>
             <li>
-              <MapPin size={18} className="mb-3" />
+              <MapPin size={18} className="mb-1" />
 
-              <div className="space-y-4">
+              <div className="">
                 {contactSlice.map((item, index) => (
                   <div key={index}>
-                    <p className="font-semibold text-base">{item.country}</p>
+                    <p className="font-semibold text-base m-0 p-0">{item.country}</p>
 
-                    <ul className="list-none mt-1 space-y-1">
+                    <ul className="list-none">
                       {item.addresses.map((address, addrIndex) => (
                         <li
                           key={addrIndex}
-                          className="text-sm font-light before:content-['-'] before:mr-2"
+                          className="text-sm font-light before:content-['-'] before:mr-2 m-0 p-0"
                         >
                           {address}
                         </li>
