@@ -201,18 +201,23 @@ function Footer() {
               </div>
             </li>
 
+            <li >
+              <FaWhatsapp size={20}  />
+              <span className="mt-1" dir="ltr">{t("contact.phone")}</span>
+            </li>
+
+
+
+
             <li>
-              <FaWhatsapp size={20} />
-              <span dir="ltr">{t("contact.phone")}</span>
+              <Mail size={20} />
+              <a className="mt-1" href={`mailto:${t("contact.email")}`}>{t("contact.email")}</a>
             </li>
 
             <li>
-              <Mail size={18} />
-              <a href={`mailto:${t("contact.email")}`}>{t("contact.email")}</a>
-            </li>
+              <Clock size={20} /> 
 
-            <li>
-              <Clock size={18} /> {t("contact.hours")}
+              <span className="mt-1">{t("contact.hours")}</span>
             </li>
           </ul>
         </div>
