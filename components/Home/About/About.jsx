@@ -25,10 +25,25 @@ function About() {
   const [activeTab, setActiveTab] = useState(0);
 
   const items = [
+    // {
+    //   label: t("mission"),
+    //   image: mission,
+    //   checklist: [t("mission_description")],
+    // },
     {
-      label: t("mission"),
+      label: t.rich("mission", {
+        bold: (chunks) => <span className={styles.bold}>{chunks}</span>,
+      }),
       image: mission,
-      checklist: [t("mission_description")],
+      checklist: [
+        <span>
+          {t.rich("mission_description", {
+            bold: (chunks) => (
+              <span className={styles.desinalBold}>{chunks}</span>
+            ),
+          })}
+        </span>,
+      ],
     },
     {
       label: t("vision"),
@@ -96,12 +111,10 @@ function About() {
                           <CheckCircle size={20} className="shrink-0 mt-2" />
                           {t("description2")}
                         </p>
-                        {locale === "ar" && (
-                          <p className="mb-2 flex gap-2">
-                            <CheckCircle size={20} className="shrink-0 mt-2" />
-                            {t("description3")}
-                          </p>
-                        )}
+                        <p className="mb-2 flex gap-2">
+                          <CheckCircle size={20} className="shrink-0 mt-2" />
+                          {t("description3")}
+                        </p>
                       </>
                     }
                   />

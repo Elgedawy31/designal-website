@@ -5,7 +5,7 @@
   "Hero": {
 "company": "<bold>DESIGNAL</bold> ENGINEERING",
     "title": "DESIGNAL ENGINEERING <span>Construction</span> Partner",
-    "description": "From Concept to Construction, With You Every Step",
+    "description": "From Concept to Construction, With You Every Step.",
     "workBtn": "Work With Us",
     "playBtn": "Play company introduction video"
   },
@@ -17,16 +17,18 @@
   },
   "About": {
     "title": "We turn engineering challenges into practical, buildable solutions.",
-    "subTitle": "About <bold>DESIGNAL</bold> ENGINEERING",
-    "description1": "We craft innovative, code-compliant, and cost-efficient engineering designs that bring reinforced concrete and steel structures to life—anywhere in the world.",
+    "subTitle": "About <bold>DESIGNAL</bold> ENGINEERING.",
+    "description1": "We craft innovative, code-compliant, and cost-efficient engineering designs that bring reinforced concrete  structures to life—anywhere in the world.",
     "description2": "Whether your project is residential, commercial, or industrial—we provide full architectural, structural, electrical, and mechanical designs that align with your vision, budget, and timeline.",
+    "description3":"We deliver end-to-end risk assessments, identifying potential structural challenges and ensuring safety with full compliance to international standards.",
     "mission": "Our Mission",
-    "mission_description": "We deliver innovative, high-quality, and cost-efficient design solutions—fully compliant with international codes and standards —ensuring safety, precision, and lasting value worldwide.",
+    "mission_description": "At <bold>DESIGNAL</bold> Engineering, we provide integrated concrete structure designs, supported by detailed reviews and risk assessments to ensure safety, compliance, and long-term project success.",
     "vision": "Our Vision",
-    "vision_description": "To Become the global benchmark for smart and sustainable structural design in reinforced concrete and steel structures.",
+    "vision_description": "To Become the global benchmark for smart and sustainable structural design in reinforced concrete structures.",
     "team": "Our Team",
-    "team_description": "Our team brings together experienced architects, structural engineers, and MEP specialists who work in harmony to deliver cohesive, buildable, and innovative design solutions. Every member is committed to precision, quality, and understanding the unique requirements of each client to ensure project success from concept to execution. ",
-    "services": "Explore Our Services"
+    "team_description": "We take pride in our integrated team combines architecture, structural, mechanical, and electrical expertise, delivering innovative designs with thorough reviews to ensure safety, reliability, and seamless execution.",
+    "services": "Explore Our Service"
+
   },
   "Services": {
     "title": "Services",
@@ -41,21 +43,21 @@
     "service9": "Risk Assessment",
     "service10": "Quality Control",
     
-    "slogan": "From concept to reality, we engineer every detail, crafting solutions that stand the test of time",
+    "slogan": "From concept to reality, we engineer every detail, crafting solutions that stand the test of time.",
     "description1": "Complete façade and interior design with full architectural drawings tailored to client needs and code compliance.",
-    "description2": "Reinforced concrete and steel  design (foundations, slabs, beams, etc.) with structural calculations per SBC Codes or ACI&AISC360.",
+    "description2": "Reinforced concrete design (foundations, slabs, beams, etc.) with structural calculations per SBC Codes or ACI&AISC360.",
     "description3": "Design of lighting, power, wiring, and panels with safety code compliance.",
     "description4": "HVAC, plumbing, and gas systems designed for efficiency and code compliance.",
     "description5": "Detailed architectural, structural, MEP shop drawings ready for site execution.",
     "description6": "On-site supervision to ensure construction matches approved designs, with technical reporting.",
     "description7": "Integrated Building Information Modeling (BIM) for accurate coordination, reduced clashes, and streamlined execution:",
     "service1__title": "From façade design to interior planning, we create aesthetic, functional, and code-compliant spaces.",
-    "service2__title": "We design safe, durable, and cost-efficient reinforced concrete and steel structures.",
-    "service3__title": "For accurate coordination, reduced clashes, and streamlined execution",
-    "service4__title": "Reliable and safe power distribution designed for efficiency and performance",
-    "service5__title": "We provide sustainable mechanical design solutions for comfortable and efficient building environments",
-    "service6__title": "Execution-ready drawings tailored for contractors and site teams",
-    "service7__title": "Professional site supervision to ensure smooth project execution",
+    "service2__title": "We design safe, durable, and cost-efficient reinforced concrete structures.",
+    "service3__title": "For accurate coordination, reduced clashes, and streamlined execution.",
+    "service4__title": "Reliable and safe power distribution designed for efficiency and performance.",
+    "service5__title": "We provide sustainable mechanical design solutions for comfortable and efficient building environments.",
+    "service6__title": "Execution-ready drawings tailored for contractors and site teams.",
+    "service7__title": "Professional site supervision to ensure smooth project execution.",
     "service8__title": "We provide advanced parametric design solutions using Grasshopper, enabling flexible modelling, rapid design iterations.",
     "service9__title": "Identify potential structural and construction risks, ensure safety compliance, and support better project decisions and delivery.",
     "service10__title": "We maintain strict quality standards to ensure all products and services remain reliable and consistent.",
@@ -68,11 +70,10 @@
 
     "s2_1": "Structural analysis and calculations using trusted engineering softwares.",
     "s2_2": "Design of substructure and superstructure systems.",
-    "s2_3": "We deliver safe and cost-efficient steel structure design with complete analysis, 3D modelling, and stability",
-    "s2_4": "We provide accurate detailed shop drawings, fabrication drawings, Steel detailing, and assembly plans to ensure precise and on-site installation.",
-    "s2_5": "Compliance with SBC, ACI, and AISC standards.",
-    "s2_6": "Optimized structural solutions for each project.",
-    "s2_7": "Analyze potential risks in the architectural and engineering designs, and all elements of the project, apply precise strategies that minimize risks and ensure the safety and sustainability of the facilities.",
+    "s2_3": "We deliver safe and cost-efficient structure design with complete analysis, 3D modelling, and stability checks.",
+    "s2_4": "We provide accurate detailed shop drawings, fabrication drawings, and assembly plans to ensure precise and on-site installation.",
+    "s2_5": "Optimized structural solutions for each project.",
+    "s2_6": "Analyze potential design risks across all project elements and apply effective strategies to minimize them, ensuring safe and sustainable Structures.",
 
     "s3_1": "3D BIM modeling for architectural, structural, and MEP systems.",
     "s3_2": "Clash detection and resolution between disciplines.",
@@ -95,7 +96,7 @@
 
     "s6_1": "Architectural shop drawings (finishes, ceilings, furniture layouts, etc).",
     "s6_2": "Reinforcement detailing for concrete works.",
-    "s6_3": "Structural steel fabrication and assembly details.",
+    "s6_3": "Structural fabrication and assembly details.",
     "s6_4": "Power and lighting installation layouts.",
     "s6_5": "cable routing, panel schedules, grounding systems, and low-current networks for accurate and coordinated installation.",
     "s6_6": "Mechanical networks for HVAC, plumbing, and firefighting.",
@@ -112,19 +113,19 @@
     "s8_5": "Seamless transfer of parametric data into BIM platforms for coordination and clash detection.",
 
     "s9_1": "Reviewing and detecting potential architectural, structural, and foundation design, implementation risks.",
-    "s9_2": "Assessing the potential effect of risks on stability, safety, and performance of concrete and steel structures.",
+    "s9_2": "Assessing the potential effect of risks on stability, safety, and performance of concrete structures.",
     "s9_3": "Ensuring full alignment with international and local standards.",
     "s9_4": "Developing proactive solutions to minimize or eliminate risks.",
     "s9_5": "Providing clear recommendations to support safe and informed project decisions.",
 
     "s10_1": "Ensuring architectural, structural, and engineering designs meet standards and client requirements.",
     "s10_2": "Identifying potential risks in designs and construction processes and implementing mitigation strategies.",
-    "s10_3": "Verifying quality of Architectural, Steel, etc, designs before implementation.",
+    "s10_3": "Verifying quality of Architectural, etc, designs before implementation.",
     "s10_4": "Overseeing execution of projects to ensure accuracy, safety, and adherence to specifications.",
     "s10_5": "Evaluating systems and structures for reliability and recommending continuous enhancements."
   },
   "Stats": {
-    "title": "Shaping tomorrow’s building and civil construction",
+    "title": "Shaping tomorrow’s building and civil construction.",
     "projects": "Project Completed",
     "workers": "Team Members",
     "award": "Clients",
@@ -140,7 +141,8 @@
   },
   "Contacts": {
     "office": "Head Office",
-    "address": "Samir Abd El-Raouf, Al Manteqah Al Thamenah, Nasr City, Cairo, Egypt 2nd Floor, Al-Mottaheda Tower, KFS, Egypt",
+    "address1": "Samir Abd El-Raouf, Al Manteqah Al Thamenah, Nasr City, Cairo, Egypt",
+    "address2": "2nd Floor, Al-Mottaheda Tower, KFS, Egypt",
     "phone": "Phones",
     "number": "+20 15 5865 1040",
     "mail": "Write Us",
@@ -171,8 +173,8 @@
     "q2": "Are your designs compliant with the Saudi Building Code?",
     "a2": "Absolutely: all our works comply with the Saudi Building Code and international standards.",
 
-    "q3": "Can you provide shop drawings and fabrication drawings for metal structures and façades?",
-    "a3": "Yes, we deliver precise shop drawings and fabrication drawings tailored for Steel structures and façade systems such as Cladding, Curtain wall and Structure Glazing, etc.",
+    "q3": "Can you provide shop drawings and fabrication drawings for Structures and façades?",
+    "a3": "Yes, we deliver precise shop drawings and fabrication drawings tailored for structures and façade systems such as Cladding, Curtain wall and Structure Glazing, etc.",
 
     "q4": "Do you offer BIM services, and up to which LOD?",
     "a4": "Yes, we provide full BIM services from LOD100 to LOD500.",
@@ -211,15 +213,26 @@
     },
     "contactTitle": "Get In Touch",
     "contact": {
-      "address1": "Samir Abd El-Raouf, Al Manteqah Al Thamenah, Nasr City, Cairo, Egypt",
-      "address2": "2nd Floor, Al-Mottaheda Tower, Kafr El-Sheikh, Egypt",
+       "slice": [
+      {
+        "country": "Egypt",
+        "addresses": [
+          "Samir Abd El-Raouf, Nasr City, Cairo, Egypt",
+          "2nd Floor, Al-Mottaheda Tower, KFS, Egypt"
+        ]
+      },
+      {
+        "country": "Netherlands",
+        "addresses": ["Weena 290, 10th floor, 3012 NJ, Rotterdam City Centre"]
+      }
+    ],
       "phone": "+20 15 5865 1040",
       "email": "contactus@designal.cc",
       "hours": "Sat – Thu : 9am to 5pm",
       "working__hours": "Working hours",
       "contact_us": "Contact Us"
     },
-    "copy": "All Rights Reserved. "
+    "copy": "All Rights Reserved."
   },
   "Terms": {
     "title": "Terms & Conditions",
