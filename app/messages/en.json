@@ -3,7 +3,7 @@
     "title": "Hello world!"
   },
   "Hero": {
-"company": "<bold>DESIGNAL</bold> ENGINEERING",
+    "company": "<bold>DESIGNAL</bold> ENGINEERING",
     "title": "DESIGNAL ENGINEERING <span>Construction</span> Partner",
     "description": "From Concept to Construction, With You Every Step.",
     "workBtn": "Work With Us",
@@ -19,16 +19,15 @@
     "title": "We turn engineering challenges into practical, buildable solutions.",
     "subTitle": "About <bold>DESIGNAL</bold> ENGINEERING.",
     "description1": "We craft innovative, code-compliant, and cost-efficient engineering designs that bring reinforced concrete  structures to life—anywhere in the world.",
-    "description2": "Whether your project is residential, commercial, or industrial—we provide full architectural, structural, electrical, and mechanical designs that align with your vision, budget, and timeline.",
-    "description3":"We deliver end-to-end risk assessments, identifying potential structural challenges and ensuring safety with full compliance to international standards.",
+    "description2": "Whether your project is residential, commercial, or industrial—we provide full architectural, structural, designs that align with your vision, budget, and timeline.",
+    "description3": "We deliver end-to-end risk assessments, identifying potential structural challenges and ensuring safety with full compliance to international standards.",
     "mission": "Our Mission",
     "mission_description": "At <bold>DESIGNAL</bold> Engineering, we provide integrated concrete structure designs, supported by detailed reviews and risk assessments to ensure safety, compliance, and long-term project success.",
     "vision": "Our Vision",
     "vision_description": "To Become the global benchmark for smart and sustainable structural design in reinforced concrete structures.",
     "team": "Our Team",
-    "team_description": "We take pride in our integrated team combines architecture, structural, mechanical, and electrical expertise, delivering innovative designs with thorough reviews to ensure safety, reliability, and seamless execution.",
+    "team_description": "We take pride in our integrated team combines architecture, structural expertise, delivering innovative designs with thorough reviews to ensure safety, reliability, and seamless execution.",
     "services": "Explore Our Service"
-
   },
   "Services": {
     "title": "Services",
@@ -42,7 +41,7 @@
     "service8": "Computational Design",
     "service9": "Risk Assessment",
     "service10": "Quality Control",
-    
+
     "slogan": "From concept to reality, we engineer every detail, crafting solutions that stand the test of time.",
     "description1": "Complete façade and interior design with full architectural drawings tailored to client needs and code compliance.",
     "description2": "Reinforced concrete design (foundations, slabs, beams, etc.) with structural calculations per SBC Codes or ACI&AISC360.",
@@ -105,7 +104,7 @@
     "s7_2": "Ensuring construction matches approved drawings and standards.",
     "s7_3": "Reporting to clients and contractors.",
     "s7_4": "Verifying material compliance and workmanship quality.",
-    
+
     "s8_1": "From architectural concept to parametric modelling, enabling flexible and precise complex geometries.",
     "s8_2": "Generating optimized and customized interior layouts, furniture, etc.",
     "s8_3": "From complex façade geometries to precise façade fabrication-ready outputs.",
@@ -126,10 +125,10 @@
   },
   "Stats": {
     "title": "Shaping tomorrow’s building and civil construction.",
-    "projects": "Project Completed",
+    "projects": "Reviewed Project",
     "workers": "Team Members",
     "award": "Clients",
-    "Risks":"Mitigated Risks"
+    "Risks": "Mitigated Risks"
   },
   "Note": {
     "title": "Every great structure begins with the right advice, Reach out today and let our experts guide you.",
@@ -213,19 +212,19 @@
     },
     "contactTitle": "Get In Touch",
     "contact": {
-       "slice": [
-      {
-        "country": "Egypt",
-        "addresses": [
-          "Samir Abd El-Raouf, Nasr City, Cairo, Egypt",
-          "2nd Floor, Al-Mottaheda Tower, KFS, Egypt"
-        ]
-      },
-      {
-        "country": "Netherlands",
-        "addresses": ["Weena 290, 10th floor, 3012 NJ, Rotterdam City Centre"]
-      }
-    ],
+      "slice": [
+        {
+          "country": "Egypt",
+          "addresses": [
+            "Al-Mottaheda Tower, 2nd & 9th Floor, KFS, Egypt.",
+            "Gadallah Tower, 3rd & 4th Floor, KFS, Egypt."
+          ]
+        },
+        {
+          "country": "Netherlands",
+          "addresses": ["Weena 290, 10th floor, 3012 NJ, Rotterdam City Centre"]
+        }
+      ],
       "phone": "+20 15 5865 1040",
       "email": "contactus@designal.cc",
       "hours": "Sat – Thu : 9am to 5pm",
