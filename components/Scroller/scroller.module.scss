@@ -1,3 +1,5 @@
+@use "sass:color";
+
 .scrollToTop {
   position: fixed;
   bottom: 30px;
@@ -17,7 +19,7 @@
   z-index: 999;
 
   &:hover {
-    background: darken(#1ea5ff, 10%);
+    background: color.adjust(#1ea5ff, $lightness: -10%, $space: hsl);
     transform: translateY(-4px);
   }
 }
