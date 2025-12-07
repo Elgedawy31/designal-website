@@ -110,7 +110,7 @@ export const metadata = {
 };
 
 export default async function RootLayout({ children, params }) {
-  const { locale } = params;
+  const { locale } = await params;
   console.log("Current locale:", locale);
 
   let messages;

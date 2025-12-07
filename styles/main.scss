@@ -1,6 +1,7 @@
-@import "tailwindcss";
-@import "./variables";
-@import "./fonts";
+@use "tailwindcss";
+@use "./variables";
+@use "./fonts";
+
 
 * {
     box-sizing: border-box;
