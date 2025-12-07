@@ -1,12 +1,15 @@
+"use client";
 import styles from "./hero.module.scss";
 import Container from "@/components/layouts/Container/Container";
 import { Play } from "lucide-react";
-import HeroSwiper from "./swiper/Swiper";
+import dynamic from "next/dynamic";
 import FadeIn from "@/components/Animation/FadeIn";
 import SlideInLeft from "@/components/Animation/SlideIn";
 import { useTranslations } from "next-intl";
 import Link from "next/link";
 import { useLocale } from "next-intl";
+
+const HeroSwiper = dynamic(() => import("./swiper/Swiper"), { ssr: false });
 
 export default function Hero() {
   const locale = useLocale();
