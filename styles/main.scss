@@ -1,50 +1,49 @@
-@import "tailwindcss";
-@import "./variables";
-@import "./fonts";
+@use "tailwindcss";
+@use "./variables";
+@use "./fonts";
 
 * {
-    box-sizing: border-box;
+  box-sizing: border-box;
 }
 
 html {
-    scroll-behavior: smooth;
+  scroll-behavior: smooth;
 }
 
 html[lang="ar"] body {
-    // font-family: alex;
+  // font-family: alex;
 }
 
 #root {
-    margin: 0;
-    padding: 0;
+  margin: 0;
+  padding: 0;
 }
 
 body {
-    margin: 0;
-    padding: 0;
-    animation: fiexdDisply 1.8s ease-in forwards;
+  margin: 0;
+  padding: 0;
+  animation: fiexdDisply 1.8s ease-in forwards;
 }
 
 @keyframes fiexdDisply {
-    from {
-        overflow: hidden;
-    }
+  from {
+    overflow: hidden;
+  }
 
-    to {
-        overflow: auto;
-    }
+  to {
+    overflow: auto;
+  }
 }
-
 
 // custom Tabs class
 .my-tab {
-    @apply whitespace-nowrap px-10 py-2 rounded-md;
+  @apply whitespace-nowrap px-10 py-2 rounded-md;
 }
 
 .my-tab-active {
-    @apply bg-white shadow-md border-b-4 border-[#1f54a2] text-[#031B3F];
+  @apply bg-white shadow-md border-b-4 border-[#1f54a2] text-[#031B3F];
 }
 
 .my-tab-inactive {
-    @apply bg-gray-100 hover:bg-gray-200 text-gray-700;
+  @apply bg-gray-100 hover:bg-gray-200 text-gray-700;
 }
